@@ -1,12 +1,12 @@
-import models  # noqa: F401  (registers all tables on Base before create_all)
-from database import Base, SessionLocal, engine
+"""Run `alembic upgrade head` first — this no longer creates tables itself."""
+
+from database import SessionLocal
 from models import Table
 
 TABLE_LABELS = [str(n) for n in range(1, 16)]
 
 
 def run():
-    Base.metadata.create_all(bind=engine)
     seen_labels = set(TABLE_LABELS)
 
     db = SessionLocal()
