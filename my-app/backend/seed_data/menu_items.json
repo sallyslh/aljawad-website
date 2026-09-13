@@ -1,0 +1,1142 @@
+[
+  {
+    "slug": "cold-appetizers__hummus",
+    "name": "Hummus",
+    "category": "Cold Appetizers",
+    "price": 7
+  },
+  {
+    "slug": "cold-appetizers__pesto-hummus",
+    "name": "Pesto Hummus",
+    "category": "Cold Appetizers",
+    "price": 8
+  },
+  {
+    "slug": "cold-appetizers__moutabbal-eggplant",
+    "name": "Moutabbal Eggplant",
+    "category": "Cold Appetizers",
+    "price": 7
+  },
+  {
+    "slug": "cold-appetizers__mashed-avocado",
+    "name": "Mashed Avocado",
+    "category": "Cold Appetizers",
+    "price": 9
+  },
+  {
+    "slug": "cold-appetizers__istanbouli-eggplant",
+    "name": "Istanbouli Eggplant",
+    "category": "Cold Appetizers",
+    "price": 8
+  },
+  {
+    "slug": "cold-appetizers__mohamara",
+    "name": "Mohamara",
+    "category": "Cold Appetizers",
+    "price": 7
+  },
+  {
+    "slug": "cold-appetizers__hindbeh",
+    "name": "Hindbeh",
+    "category": "Cold Appetizers",
+    "price": 7
+  },
+  {
+    "slug": "cold-appetizers__vine-leaves",
+    "name": "Vine Leaves",
+    "category": "Cold Appetizers",
+    "price": 8
+  },
+  {
+    "slug": "cold-appetizers__eggplant-bourak-plate",
+    "name": "Eggplant Bourak Plate",
+    "category": "Cold Appetizers",
+    "price": 5
+  },
+  {
+    "slug": "hot-appetizers__hummus-meat",
+    "name": "Hummus Meat",
+    "category": "Hot Appetizers",
+    "price": 15
+  },
+  {
+    "slug": "hot-appetizers__chicken-shawarma-plate",
+    "name": "Chicken Shawarma Plate",
+    "category": "Hot Appetizers",
+    "price": 12
+  },
+  {
+    "slug": "hot-appetizers__hummus-with-hawsa",
+    "name": "Hummus with Hawsa",
+    "category": "Hot Appetizers",
+    "price": 15
+  },
+  {
+    "slug": "hot-appetizers__chicken-liver-with-pomegranate",
+    "name": "Chicken Liver With Pomegranate",
+    "category": "Hot Appetizers",
+    "price": 10
+  },
+  {
+    "slug": "hot-appetizers__makanek",
+    "name": "Makanek",
+    "category": "Hot Appetizers",
+    "price": 13
+  },
+  {
+    "slug": "hot-appetizers__soujouk",
+    "name": "Soujouk",
+    "category": "Hot Appetizers",
+    "price": 13
+  },
+  {
+    "slug": "hot-appetizers__pomegranate-with-ras-asfour",
+    "name": "Pomegranate with Ras Asfour",
+    "category": "Hot Appetizers",
+    "price": 19
+  },
+  {
+    "slug": "hot-appetizers__beef-shawarma-plate",
+    "name": "Beef Shawarma Plate",
+    "category": "Hot Appetizers",
+    "price": 13
+  },
+  {
+    "slug": "hot-appetizers__kebbeh-b-laban",
+    "name": "Kebbeh B Laban",
+    "category": "Hot Appetizers",
+    "price": 12
+  },
+  {
+    "slug": "hot-appetizers__shish-barak",
+    "name": "Shish Barak",
+    "category": "Hot Appetizers",
+    "price": 12
+  },
+  {
+    "slug": "hot-appetizers__provencal-shrimps",
+    "name": "Provencal Shrimps",
+    "category": "Hot Appetizers",
+    "price": 14
+  },
+  {
+    "slug": "hot-appetizers__shrimps-with-ginger-and-honey",
+    "name": "Shrimps with Ginger & Honey",
+    "category": "Hot Appetizers",
+    "price": 15
+  },
+  {
+    "slug": "hot-appetizers__shrimps-fatteh",
+    "name": "Shrimps Fatteh",
+    "category": "Hot Appetizers",
+    "price": 15
+  },
+  {
+    "slug": "hot-appetizers__fawaregh-plate",
+    "name": "صحن فوارغ.",
+    "category": "Hot Appetizers",
+    "price": 13
+  },
+  {
+    "slug": "hot-appetizers__eggplant-fatteh",
+    "name": "Eggplant Fatteh",
+    "category": "Hot Appetizers",
+    "price": 9
+  },
+  {
+    "slug": "hot-appetizers__beef-fatteh",
+    "name": "Beef Fatteh",
+    "category": "Hot Appetizers",
+    "price": 11
+  },
+  {
+    "slug": "hot-appetizers__hummus-fatteh",
+    "name": "Hummus Fatteh",
+    "category": "Hot Appetizers",
+    "price": 9
+  },
+  {
+    "slug": "hot-appetizers__chili-potato",
+    "name": "Chili Potato",
+    "category": "Hot Appetizers",
+    "price": 7
+  },
+  {
+    "slug": "hot-appetizers__french-fries",
+    "name": "French Fries",
+    "category": "Hot Appetizers",
+    "price": 7
+  },
+  {
+    "slug": "hot-appetizers__kebbeh-jar-with-walnuts",
+    "name": "Kebbeh Jar With Walnuts",
+    "category": "Hot Appetizers",
+    "price": 12
+  },
+  {
+    "slug": "hot-appetizers__cheese-sambousek",
+    "name": "Cheese Sambousek",
+    "category": "Hot Appetizers",
+    "price": 7
+  },
+  {
+    "slug": "hot-appetizers__grilled-chicken-liver",
+    "name": "Grilled Chicken Liver",
+    "category": "Hot Appetizers",
+    "price": 12
+  },
+  {
+    "slug": "hot-appetizers__beef-sambousek",
+    "name": "Beef Sambousek",
+    "category": "Hot Appetizers",
+    "price": 8.5
+  },
+  {
+    "slug": "hot-appetizers__spinach-fatayer",
+    "name": "Spinach Fatayer",
+    "category": "Hot Appetizers",
+    "price": 6
+  },
+  {
+    "slug": "hot-appetizers__fried-cheese-rolls",
+    "name": "Fried Cheese Rolls",
+    "category": "Hot Appetizers",
+    "price": 7
+  },
+  {
+    "slug": "hot-appetizers__grilled-cheese-rolls",
+    "name": "Grilled Cheese Rolls",
+    "category": "Hot Appetizers",
+    "price": 7
+  },
+  {
+    "slug": "hot-appetizers__fried-kebbeh",
+    "name": "Fried Kebbeh",
+    "category": "Hot Appetizers",
+    "price": 9
+  },
+  {
+    "slug": "hot-appetizers__kabab-with-cherry",
+    "name": "Kabab with Cherry",
+    "category": "Hot Appetizers",
+    "price": 16
+  },
+  {
+    "slug": "hot-appetizers__sefiha-half-dozen",
+    "name": "Sefiha Half Dozen",
+    "category": "Hot Appetizers",
+    "price": 5
+  },
+  {
+    "slug": "hot-appetizers__sefiha-dozen",
+    "name": "Sefiha Dozen",
+    "category": "Hot Appetizers",
+    "price": 9
+  },
+  {
+    "slug": "salad__fattoush",
+    "name": "Fattoush",
+    "category": "Salad",
+    "price": 8
+  },
+  {
+    "slug": "salad__tabbouleh",
+    "name": "Tabbouleh",
+    "category": "Salad",
+    "price": 8
+  },
+  {
+    "slug": "salad__rocca",
+    "name": "Rocca",
+    "category": "Salad",
+    "price": 7
+  },
+  {
+    "slug": "salad__rocca-beetroot",
+    "name": "Rocca BeetRoot",
+    "category": "Salad",
+    "price": 7
+  },
+  {
+    "slug": "salad__rocca-parmigiano",
+    "name": "Rocca Parmigiano",
+    "category": "Salad",
+    "price": 9
+  },
+  {
+    "slug": "salad__chicken-caesar",
+    "name": "Chicken Caesar",
+    "category": "Salad",
+    "price": 15
+  },
+  {
+    "slug": "salad__kale-quinoa",
+    "name": "Kale & Quinoa",
+    "category": "Salad",
+    "price": 15
+  },
+  {
+    "slug": "salad__avocado-shrimps",
+    "name": "Avocado Shrimps",
+    "category": "Salad",
+    "price": 20
+  },
+  {
+    "slug": "salad__ricotta-salmon-with-asparagus",
+    "name": "Ricotta Salmon With Asparagus",
+    "category": "Salad",
+    "price": 23
+  },
+  {
+    "slug": "salad__beetroot-salad",
+    "name": "Beetroot Salad",
+    "category": "Salad",
+    "price": 9
+  },
+  {
+    "slug": "salad__green-chicken",
+    "name": "Green Chicken",
+    "category": "Salad",
+    "price": 14
+  },
+  {
+    "slug": "italian-dishes__pollo-al-forno",
+    "name": "Pollo al-Forno",
+    "category": "Italian Dishes",
+    "price": 24
+  },
+  {
+    "slug": "italian-dishes__scalopini-chicken",
+    "name": "Scalopini Chicken",
+    "category": "Italian Dishes",
+    "price": 24
+  },
+  {
+    "slug": "italian-dishes__italian-steak",
+    "name": "Italian Steak",
+    "category": "Italian Dishes",
+    "price": 36
+  },
+  {
+    "slug": "italian-dishes__shrimp-spaghetti-pomodoro",
+    "name": "Shrimp Spaghetti Pomodoro",
+    "category": "Italian Dishes",
+    "price": 24
+  },
+  {
+    "slug": "italian-dishes__penne-arrabbiata",
+    "name": "Penne Arrabbiata",
+    "category": "Italian Dishes",
+    "price": 16
+  },
+  {
+    "slug": "italian-dishes__fettuccine-al-pollo",
+    "name": "Fettuccine AL Pollo",
+    "category": "Italian Dishes",
+    "price": 20
+  },
+  {
+    "slug": "italian-dishes__shrimp-fettuccine",
+    "name": "Shrimp Fettuccine",
+    "category": "Italian Dishes",
+    "price": 20
+  },
+  {
+    "slug": "mashawi__boneless-chicken",
+    "name": "Boneless Chicken",
+    "category": "Mashawi",
+    "price": 20
+  },
+  {
+    "slug": "mashawi__grilled-chicken-wings",
+    "name": "Grilled Chicken Wings",
+    "category": "Mashawi",
+    "price": 15
+  },
+  {
+    "slug": "mashawi__kafta-arayes",
+    "name": "Kafta Arayes",
+    "category": "Mashawi",
+    "price": 13
+  },
+  {
+    "slug": "mashawi__grilled-kafta",
+    "name": "Grilled Kafta",
+    "category": "Mashawi",
+    "price": 20
+  },
+  {
+    "slug": "mashawi__grilled-beef-fillet",
+    "name": "Grilled Beef Fillet",
+    "category": "Mashawi",
+    "price": 28
+  },
+  {
+    "slug": "mashawi__red-or-white-tawouk",
+    "name": "Red or White Tawouk",
+    "category": "Mashawi",
+    "price": 20
+  },
+  {
+    "slug": "mashawi__mixed-grilled",
+    "name": "Mixed Grilled",
+    "category": "Mashawi",
+    "price": 26
+  },
+  {
+    "slug": "mashawi__1kg-grilled-tawouk",
+    "name": "1KG Grilled Tawouk",
+    "category": "Mashawi",
+    "price": 55
+  },
+  {
+    "slug": "mashawi__1kg-grilled-kafta",
+    "name": "1KG Grilled Kafta",
+    "category": "Mashawi",
+    "price": 55
+  },
+  {
+    "slug": "mashawi__1kg-mixed-grills",
+    "name": "1KG Mixed Grills",
+    "category": "Mashawi",
+    "price": 65
+  },
+  {
+    "slug": "mashawi__1kg-grilled-meat",
+    "name": "1Kg Grilled Meat",
+    "category": "Mashawi",
+    "price": 70
+  },
+  {
+    "slug": "mashawi__mixed-grills-with-lamb-chops",
+    "name": "Mixed Grills With Lamb Chops",
+    "category": "Mashawi",
+    "price": 68
+  },
+  {
+    "slug": "mashawi__grilled-lamb-chops",
+    "name": "Grilled Lamb Chops",
+    "category": "Mashawi",
+    "price": 39
+  },
+  {
+    "slug": "main-dishes__mushroom-steak",
+    "name": "Mushroom Steak",
+    "category": "Main Dishes",
+    "price": 30
+  },
+  {
+    "slug": "main-dishes__pepper-steak",
+    "name": "Pepper Steak",
+    "category": "Main Dishes",
+    "price": 28
+  },
+  {
+    "slug": "main-dishes__roast-beef",
+    "name": "Roast Beef",
+    "category": "Main Dishes",
+    "price": 24
+  },
+  {
+    "slug": "main-dishes__mushroom-chicken",
+    "name": "Mushroom Chicken",
+    "category": "Main Dishes",
+    "price": 23
+  },
+  {
+    "slug": "main-dishes__pepper-chicken",
+    "name": "Pepper Chicken",
+    "category": "Main Dishes",
+    "price": 21.5
+  },
+  {
+    "slug": "main-dishes__carciofi-chicken",
+    "name": "Carciofi Chicken",
+    "category": "Main Dishes",
+    "price": 24
+  },
+  {
+    "slug": "main-dishes__tandoori-chicken",
+    "name": "Tandoori Chicken",
+    "category": "Main Dishes",
+    "price": 20
+  },
+  {
+    "slug": "main-dishes__escalope-chicken",
+    "name": "Escalope Chicken",
+    "category": "Main Dishes",
+    "price": 19
+  },
+  {
+    "slug": "main-dishes__cordon-bleu",
+    "name": "Cordon Bleu",
+    "category": "Main Dishes",
+    "price": 23
+  },
+  {
+    "slug": "main-dishes__chicken-nachos",
+    "name": "Chicken Nachos",
+    "category": "Main Dishes",
+    "price": 20
+  },
+  {
+    "slug": "main-dishes__koussa-ablama",
+    "name": "Koussa Ablama",
+    "category": "Main Dishes",
+    "price": 18
+  },
+  {
+    "slug": "main-dishes__laban-immo-with-lamb-shanks",
+    "name": "Laban Immo with Lamb Shanks",
+    "category": "Main Dishes",
+    "price": 32
+  },
+  {
+    "slug": "main-dishes__koussa-warak-enab-with-lamb-chops",
+    "name": "Koussa&Warak Enab With Lamb Chops",
+    "category": "Main Dishes",
+    "price": 28
+  },
+  {
+    "slug": "sea-food__mushroom-shrimps",
+    "name": "Mushroom Shrimps",
+    "category": "Sea Food",
+    "price": 23
+  },
+  {
+    "slug": "sea-food__thai-butter-shrimps",
+    "name": "Thai Butter Shrimps",
+    "category": "Sea Food",
+    "price": 29
+  },
+  {
+    "slug": "sea-food__shrimps-pan",
+    "name": "Shrimps Pané",
+    "category": "Sea Food",
+    "price": 20
+  },
+  {
+    "slug": "sea-food__grilled-salmon-with-spinach",
+    "name": "Grilled Salmon with Spinach",
+    "category": "Sea Food",
+    "price": 34
+  },
+  {
+    "slug": "sea-food__meuni-re-creamy-fish",
+    "name": "Meunière Creamy Fish",
+    "category": "Sea Food",
+    "price": 25
+  },
+  {
+    "slug": "sea-food__royal-grilled-shrimps",
+    "name": "Royal Grilled Shrimps",
+    "category": "Sea Food",
+    "price": 35
+  },
+  {
+    "slug": "sea-food__grilled-salmon-with-lemon",
+    "name": "Grilled Salmon with Lemon",
+    "category": "Sea Food",
+    "price": 32
+  },
+  {
+    "slug": "pizza__margherita",
+    "name": "Margherita",
+    "category": "Pizza",
+    "price": 12
+  },
+  {
+    "slug": "pizza__pepperoni",
+    "name": "Pepperoni",
+    "category": "Pizza",
+    "price": 14
+  },
+  {
+    "slug": "pizza__pizza-vegetarian-capriciosa",
+    "name": "Pizza Vegetarian Capriciosa",
+    "category": "Pizza",
+    "price": 14
+  },
+  {
+    "slug": "pizza__shrimps-pizza",
+    "name": "Shrimps Pizza",
+    "category": "Pizza",
+    "price": 22
+  },
+  {
+    "slug": "pizza__ricotta-fiorentina",
+    "name": "Ricotta Fiorentina",
+    "category": "Pizza",
+    "price": 15
+  },
+  {
+    "slug": "rice__mansaf-beef-rice",
+    "name": "Mansaf Beef Rice",
+    "category": "Rice",
+    "price": 30
+  },
+  {
+    "slug": "rice__mansaf-chicken-rice",
+    "name": "Mansaf Chicken Rice",
+    "category": "Rice",
+    "price": 22
+  },
+  {
+    "slug": "rice__mandi-rice-chicken",
+    "name": "Mandi Rice Chicken",
+    "category": "Rice",
+    "price": 22
+  },
+  {
+    "slug": "rice__mandi-rice-beef",
+    "name": "Mandi Rice Beef",
+    "category": "Rice",
+    "price": 30
+  },
+  {
+    "slug": "dessert__pain-perdu",
+    "name": "Pain Perdu",
+    "category": "Dessert",
+    "price": 13
+  },
+  {
+    "slug": "dessert__cheese-mouwaradeh",
+    "name": "Cheese Mouwaradeh",
+    "category": "Dessert",
+    "price": 12
+  },
+  {
+    "slug": "dessert__san-sebastian-cheesecake",
+    "name": "San Sebastian Cheesecake",
+    "category": "Dessert",
+    "price": 9
+  },
+  {
+    "slug": "dessert__cheesecake",
+    "name": "Cheesecake",
+    "category": "Dessert",
+    "price": 9
+  },
+  {
+    "slug": "dessert__chocolate-fondant",
+    "name": "Chocolate Fondant",
+    "category": "Dessert",
+    "price": 10
+  },
+  {
+    "slug": "dessert__nutella-crepe",
+    "name": "Nutella Crepe",
+    "category": "Dessert",
+    "price": 8
+  },
+  {
+    "slug": "dessert__lady-crepe",
+    "name": "Lady Crepe",
+    "category": "Dessert",
+    "price": 8
+  },
+  {
+    "slug": "dessert__oreo-crepe",
+    "name": "Oreo Crepe",
+    "category": "Dessert",
+    "price": 8
+  },
+  {
+    "slug": "dessert__lotus-crepe",
+    "name": "Lotus Crepe",
+    "category": "Dessert",
+    "price": 8
+  },
+  {
+    "slug": "dessert__ghazli-cup",
+    "name": "Ghazli Cup",
+    "category": "Dessert",
+    "price": 10
+  },
+  {
+    "slug": "dessert__em-ali",
+    "name": "Em Ali",
+    "category": "Dessert",
+    "price": 12
+  },
+  {
+    "slug": "dessert__kunafa",
+    "name": "Kunafa",
+    "category": "Dessert",
+    "price": 11
+  },
+  {
+    "slug": "dessert__chocolate-mou",
+    "name": "Chocolate Mou",
+    "category": "Dessert",
+    "price": 9
+  },
+  {
+    "slug": "drinks__sohat-glass-water-l",
+    "name": "Sohat Glass Water L",
+    "category": "Drinks",
+    "price": 4.5
+  },
+  {
+    "slug": "drinks__sohat-glass-water-s",
+    "name": "Sohat Glass Water S",
+    "category": "Drinks",
+    "price": 3
+  },
+  {
+    "slug": "drinks__pepsi",
+    "name": "Pepsi",
+    "category": "Drinks",
+    "price": 3.5
+  },
+  {
+    "slug": "drinks__perrier",
+    "name": "Perrier",
+    "category": "Drinks",
+    "price": 4
+  },
+  {
+    "slug": "drinks__laban-ayran",
+    "name": "Laban Ayran",
+    "category": "Drinks",
+    "price": 3.5
+  },
+  {
+    "slug": "drinks__ayran-baladi",
+    "name": "Ayran Baladi",
+    "category": "Drinks",
+    "price": 3.5
+  },
+  {
+    "slug": "drinks__via-sparkling-water-s",
+    "name": "VIA Sparkling Water S",
+    "category": "Drinks",
+    "price": 3
+  },
+  {
+    "slug": "drinks__red-bull",
+    "name": "Red Bull",
+    "category": "Drinks",
+    "price": 4.5
+  },
+  {
+    "slug": "drinks__yogurt",
+    "name": "Yogurt.",
+    "category": "Drinks",
+    "price": 3.5
+  },
+  {
+    "slug": "drinks__espresso",
+    "name": "Espresso",
+    "category": "Drinks",
+    "price": 3
+  },
+  {
+    "slug": "drinks__turkish-coffee",
+    "name": "Turkish Coffee",
+    "category": "Drinks",
+    "price": 4
+  },
+  {
+    "slug": "drinks__double-espresso",
+    "name": "Double Espresso",
+    "category": "Drinks",
+    "price": 4
+  },
+  {
+    "slug": "drinks__espresso-de-cafea",
+    "name": "Espresso de Cafea",
+    "category": "Drinks",
+    "price": 3
+  },
+  {
+    "slug": "drinks__tea",
+    "name": "Tea",
+    "category": "Drinks",
+    "price": 3
+  },
+  {
+    "slug": "drinks__zhourat-selection",
+    "name": "Zhourat Selection",
+    "category": "Drinks",
+    "price": 3
+  },
+  {
+    "slug": "drinks__yansoun",
+    "name": "Yansoun",
+    "category": "Drinks",
+    "price": 3
+  },
+  {
+    "slug": "drinks__hot-chocolate",
+    "name": "Hot Chocolate",
+    "category": "Drinks",
+    "price": 5
+  },
+  {
+    "slug": "drinks__nescafe",
+    "name": "Nescafe",
+    "category": "Drinks",
+    "price": 5
+  },
+  {
+    "slug": "drinks__cappuccino",
+    "name": "Cappuccino",
+    "category": "Drinks",
+    "price": 5
+  },
+  {
+    "slug": "drinks__turkish-coffee-rakweh",
+    "name": "Turkish Coffee Rakweh",
+    "category": "Drinks",
+    "price": 6
+  },
+  {
+    "slug": "drinks__mocha",
+    "name": "Mocha",
+    "category": "Drinks",
+    "price": 5
+  },
+  {
+    "slug": "drinks__coffee-late",
+    "name": "Coffee Late'",
+    "category": "Drinks",
+    "price": 5
+  },
+  {
+    "slug": "drinks__nescafe-with-milk",
+    "name": "Nescafe with Milk",
+    "category": "Drinks",
+    "price": 5
+  },
+  {
+    "slug": "drinks__ajami-tea",
+    "name": "Ajami Tea",
+    "category": "Drinks",
+    "price": 6
+  },
+  {
+    "slug": "drinks__mango",
+    "name": "Mango",
+    "category": "Drinks",
+    "price": 8
+  },
+  {
+    "slug": "drinks__strawberry-juice",
+    "name": "Strawberry Juice",
+    "category": "Drinks",
+    "price": 6
+  },
+  {
+    "slug": "drinks__carrot-juice",
+    "name": "Carrot Juice",
+    "category": "Drinks",
+    "price": 6
+  },
+  {
+    "slug": "drinks__apple-juice",
+    "name": "Apple Juice",
+    "category": "Drinks",
+    "price": 6
+  },
+  {
+    "slug": "drinks__orange-juice",
+    "name": "Orange Juice",
+    "category": "Drinks",
+    "price": 6
+  },
+  {
+    "slug": "drinks__cantaloupe-juice",
+    "name": "Cantaloupe Juice",
+    "category": "Drinks",
+    "price": 6
+  },
+  {
+    "slug": "drinks__pomegranate-juice",
+    "name": "Pomegranate Juice",
+    "category": "Drinks",
+    "price": 12
+  },
+  {
+    "slug": "drinks__lemonade",
+    "name": "Lemonade",
+    "category": "Drinks",
+    "price": 6
+  },
+  {
+    "slug": "drinks__minted-lemonade",
+    "name": "Minted Lemonade",
+    "category": "Drinks",
+    "price": 6
+  },
+  {
+    "slug": "drinks__kashta-with-honey-plate",
+    "name": "Kashta with Honey Plate",
+    "category": "Drinks",
+    "price": 17
+  },
+  {
+    "slug": "drinks__kashta-with-fruit-plate",
+    "name": "Kashta with Fruit Plate",
+    "category": "Drinks",
+    "price": 18
+  },
+  {
+    "slug": "drinks__ice-cream-with-fruit-plate",
+    "name": "Ice Cream with Fruit Plate",
+    "category": "Drinks",
+    "price": 18
+  },
+  {
+    "slug": "drinks__blended-cocktail",
+    "name": "Blended Cocktail",
+    "category": "Drinks",
+    "price": 8
+  },
+  {
+    "slug": "drinks__avoca-cocktail",
+    "name": "Avoca Cocktail",
+    "category": "Drinks",
+    "price": 10
+  },
+  {
+    "slug": "drinks__hazelnut-avocado",
+    "name": "Hazelnut Avocado",
+    "category": "Drinks",
+    "price": 12
+  },
+  {
+    "slug": "drinks__nutella-avocado",
+    "name": "Nutella Avocado",
+    "category": "Drinks",
+    "price": 12
+  },
+  {
+    "slug": "drinks__mango-pina-colada",
+    "name": "Mango Pina Colada",
+    "category": "Drinks",
+    "price": 7
+  },
+  {
+    "slug": "drinks__ice-coffee",
+    "name": "Ice Coffee",
+    "category": "Drinks",
+    "price": 6
+  },
+  {
+    "slug": "drinks__africano",
+    "name": "Africano",
+    "category": "Drinks",
+    "price": 8
+  },
+  {
+    "slug": "drinks__extra-fruit-plate",
+    "name": "Extra Fruit Plate",
+    "category": "Drinks",
+    "price": 25
+  },
+  {
+    "slug": "drinks__la-passion",
+    "name": "LA Passion",
+    "category": "Drinks",
+    "price": 8
+  },
+  {
+    "slug": "drinks__coco-mango",
+    "name": "COCO MANGO",
+    "category": "Drinks",
+    "price": 8
+  },
+  {
+    "slug": "drinks__claro-cielo",
+    "name": "CLARO CIELO",
+    "category": "Drinks",
+    "price": 8
+  },
+  {
+    "slug": "drinks__ocean",
+    "name": "OCEAN",
+    "category": "Drinks",
+    "price": 8
+  },
+  {
+    "slug": "drinks__caramel-frappuccino",
+    "name": "Caramel Frappuccino",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__salted-caramel-frappuccino",
+    "name": "Salted Caramel Frappuccino",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__mocha-frappuccino",
+    "name": "Mocha Frappuccino",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__cookies-shake",
+    "name": "Cookies Shake",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__chocolate-shake",
+    "name": "Chocolate Shake",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__vanilla-shake",
+    "name": "Vanilla Shake",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__strawberry-shake",
+    "name": "Strawberry Shake",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__snickers-shake",
+    "name": "Snickers Shake",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__oreo-shake",
+    "name": "Oreo Shake",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__lotus-shake",
+    "name": "Lotus Shake",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__the-green-shake",
+    "name": "The Green Shake",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__banana-milk-shake",
+    "name": "Banana Milk Shake",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__mango-vanilla-shake",
+    "name": "Mango Vanilla Shake",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__cozzy-mojito",
+    "name": "Cozzy Mojito.",
+    "category": "Drinks",
+    "price": 8
+  },
+  {
+    "slug": "drinks__kiwi-mojito",
+    "name": "Kiwi Mojito.",
+    "category": "Drinks",
+    "price": 8
+  },
+  {
+    "slug": "drinks__lime-mojito",
+    "name": "Lime Mojito.",
+    "category": "Drinks",
+    "price": 8
+  },
+  {
+    "slug": "drinks__strawberry-mojito",
+    "name": "Strawberry Mojito.",
+    "category": "Drinks",
+    "price": 8
+  },
+  {
+    "slug": "drinks__jamaican-sunrise",
+    "name": "Jamaican Sunrise.",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__energy-lemonade",
+    "name": "Energy Lemonade",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "drinks__sparkling-ginger-lemonade",
+    "name": "Sparkling Ginger Lemonade.",
+    "category": "Drinks",
+    "price": 9
+  },
+  {
+    "slug": "tobacco__maasal-apple",
+    "name": "Maasal Apple",
+    "category": "Tobacco",
+    "price": 12
+  },
+  {
+    "slug": "tobacco__maasal-grape",
+    "name": "Maasal Grape",
+    "category": "Tobacco",
+    "price": 12
+  },
+  {
+    "slug": "tobacco__maasal-grape-and-mint",
+    "name": "Maasal Grape and Mint",
+    "category": "Tobacco",
+    "price": 12
+  },
+  {
+    "slug": "tobacco__maasal-lemon-and-mint",
+    "name": "Maasal Lemon and Mint",
+    "category": "Tobacco",
+    "price": 12
+  },
+  {
+    "slug": "tobacco__tobacco-ajami",
+    "name": "Tobacco Ajami",
+    "category": "Tobacco",
+    "price": 14
+  },
+  {
+    "slug": "tobacco__bubble-and-mint",
+    "name": "Bubble and mint",
+    "category": "Tobacco",
+    "price": 12
+  },
+  {
+    "slug": "tobacco__tanbak-service",
+    "name": "خدمة تنبك.",
+    "category": "Tobacco",
+    "price": 8
+  },
+  {
+    "slug": "tobacco__maasal-service",
+    "name": "خدمة معسل.",
+    "category": "Tobacco",
+    "price": 7
+  },
+  {
+    "slug": "tobacco__extra-tanbak-head",
+    "name": "Extra Tanbak Head",
+    "category": "Tobacco",
+    "price": 8
+  },
+  {
+    "slug": "tobacco__extra-maasal-head",
+    "name": "Extra Maasal Head",
+    "category": "Tobacco",
+    "price": 7
+  }
+]

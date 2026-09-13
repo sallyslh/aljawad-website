@@ -1,0 +1,6869 @@
+[
+  {
+    "id": "cold-appetizers__hummus",
+    "name": "Hummus",
+    "category": "Cold Appetizers",
+    "price": 7.0,
+    "photo": "hummusPhoto",
+    "core": [
+      "حمص بطحينة",
+      "حمص مسلوق بليلة"
+    ],
+    "removable": [
+      "زيت زيتون",
+      "نعنع أخضر",
+      "عجينة الشاش"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten",
+        "sesame"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "A smooth, creamy hummus served with a drizzle of olive oil and crisp bread for dipping."
+  },
+  {
+    "id": "cold-appetizers__pesto-hummus",
+    "name": "Pesto Hummus",
+    "category": "Cold Appetizers",
+    "price": 8.0,
+    "photo": "pestoHummusPhoto",
+    "core": [
+      "خلطة حمص بيستو"
+    ],
+    "removable": [
+      "خلطة الجوز والحر",
+      "زيت زيتون",
+      "نعنع",
+      "عجينة الشاش"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "nuts"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "A creamy hummus with a fresh pesto twist, finished with a little heat and served with crisp bread."
+  },
+  {
+    "id": "cold-appetizers__moutabbal-eggplant",
+    "name": "Moutabbal Eggplant",
+    "category": "Cold Appetizers",
+    "price": 7.0,
+    "photo": "moutabbalEggplantPhoto",
+    "core": [
+      "متبل الباذنجان"
+    ],
+    "removable": [
+      "رمان حب",
+      "زيت زيتون",
+      "نعنع",
+      "عجينة الشاش"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Smoky, velvety eggplant dip with bright pomegranate and fresh mint, served with crisp bread."
+  },
+  {
+    "id": "cold-appetizers__mashed-avocado",
+    "name": "Mashed Avocado",
+    "category": "Cold Appetizers",
+    "price": 9.0,
+    "photo": "mashedAvocadoPhoto",
+    "core": [
+      "أفوكا"
+    ],
+    "removable": [
+      "عصير الحامض",
+      "ملح",
+      "زيت زيتون",
+      "كمون",
+      "نعنع",
+      "بندورة كرزية",
+      "جوز"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "nuts"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "A refreshing, creamy avocado mash with a citrusy lift and a satisfying touch of crunch."
+  },
+  {
+    "id": "cold-appetizers__istanbouli-eggplant",
+    "name": "Istanbouli Eggplant",
+    "category": "Cold Appetizers",
+    "price": 8.0,
+    "photo": "istanbouliEggplantPhoto",
+    "core": [
+      "باذنجان محشي"
+    ],
+    "removable": [
+      "صلصة اللبن والطحينة",
+      "جوز",
+      "بندورة كرزية",
+      "نعناع",
+      "رمان حب",
+      "عجينة شاش"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy",
+        "gluten",
+        "nuts",
+        "sesame"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Tender stuffed eggplant topped with a smooth, tangy sauce and sweet pomegranate for a rich yet refreshing bite."
+  },
+  {
+    "id": "cold-appetizers__mohamara",
+    "name": "Mohamara",
+    "category": "Cold Appetizers",
+    "price": 7.0,
+    "photo": "mohamaraPhoto",
+    "core": [
+      "محمرة"
+    ],
+    "removable": [
+      "جوز",
+      "دبس الرمان",
+      "رمان حب",
+      "زيت زيتون",
+      "نعنع",
+      "عجينة الشاش"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "nuts"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "A bold, slightly smoky pepper and walnut spread with a sweet-tart finish, served with crisp bread."
+  },
+  {
+    "id": "cold-appetizers__hindbeh",
+    "name": "Hindbeh",
+    "category": "Cold Appetizers",
+    "price": 7.0,
+    "photo": "hindbehPhoto",
+    "core": [
+      "هندبة"
+    ],
+    "removable": [
+      "بصل مقلي مقرمش",
+      "حامض",
+      "برش حامض",
+      "رمان حب"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Tender bitter greens brightened with lemon and topped with crispy onions and juicy pomegranate."
+  },
+  {
+    "id": "cold-appetizers__vine-leaves",
+    "name": "Vine Leaves",
+    "category": "Cold Appetizers",
+    "price": 8.0,
+    "photo": "vineLeavesPhoto",
+    "core": [
+      "ورق عنب"
+    ],
+    "removable": [
+      "فجل",
+      "شرائح الحامض",
+      "رمان",
+      "نعنع",
+      "بصل",
+      "بصل أخضر"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Delicate stuffed vine leaves served cool with fresh, zesty garnishes for a light and tangy bite."
+  },
+  {
+    "id": "cold-appetizers__eggplant-bourak-plate",
+    "name": "Eggplant Bourak Plate",
+    "category": "Cold Appetizers",
+    "price": 5.0,
+    "photo": "eggplantBourakPlatePhoto",
+    "core": [
+      "باذنجان",
+      "عجينة بورك مقلية"
+    ],
+    "removable": [
+      "جبنة",
+      "زيت زيتون"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Crispy eggplant-filled pastries with a warm, savory center and a deliciously cheesy finish."
+  },
+  {
+    "id": "hot-appetizers__hummus-meat",
+    "name": "Hummus Meat",
+    "category": "Hot Appetizers",
+    "photo": "hummusMeatPhoto",
+    "price": 15.0,
+    "core": [
+      "حمص بطحينة",
+      "لحمة مفرومة مقلية",
+      "صنوبر",
+      "زيت زيتون",
+      "خلطة الملح والبهار"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten",
+        "nuts",
+        "sesame"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 1,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Warm, creamy hummus topped with savory spiced meat and toasted pine nuts for a rich, comforting bite."
+  },
+  {
+    "id": "hot-appetizers__chicken-shawarma-plate",
+    "name": "Chicken Shawarma Plate",
+    "category": "Hot Appetizers",
+    "price": 12.0,
+    "core": [
+      "دجاج شاورما مشرح"
+    ],
+    "removable": [
+      "طرطور",
+      "بطاطا مقلية",
+      "كبيس",
+      "خبز"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten",
+        "sulfites_pickles"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Tender spiced chicken shawarma served with creamy tahini, crisp fries, pickles, and warm bread."
+  },
+  {
+    "id": "hot-appetizers__hummus-with-hawsa",
+    "name": "Hummus with Hawsa",
+    "category": "Hot Appetizers",
+    "photo": "hummusWithHawsaPhoto",
+    "price": 15.0,
+    "core": [
+      "خلطة حمص هوسا",
+      "لحمة هوسا",
+      "آروم ماجي",
+      "فستق عبيد مجروش",
+      "حر أخضر",
+      "خلطة الملح والبهار"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "nuts"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 2,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "A warm, hearty hummus topped with richly seasoned meat, crunchy peanuts, and a gentle green chili kick."
+  },
+  {
+    "id": "hot-appetizers__chicken-liver-with-pomegranate",
+    "name": "Chicken Liver With Pomegranate",
+    "category": "Hot Appetizers",
+    "photo": "chickenLiverWithPomegranatePhoto",
+    "price": 10.0,
+    "core": [
+      "سودة دجاج",
+      "زيت نباتي",
+      "زبدة",
+      "خلطة الملح والبهار",
+      "ثوزم",
+      "دبس الرمان",
+      "عصير الحامض",
+      "برش الحامض"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "offal",
+        "chicken"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 1,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Tender chicken livers with a rich, savory flavor balanced by tangy pomegranate and a bright citrus finish."
+  },
+  {
+    "id": "hot-appetizers__makanek",
+    "name": "Makanek",
+    "category": "Hot Appetizers",
+    "photo": "makanekPhoto",
+    "price": 13.0,
+    "core": [
+      "مقانق",
+      "عصير الحامض",
+      "زيت دوار الشمس",
+      "دبس الرمان",
+      "زبدة",
+      "ملح",
+      "برش الحامض"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Juicy little sausages with a sweet-tangy glaze and a bright citrus finish."
+  },
+  {
+    "id": "hot-appetizers__soujouk",
+    "name": "Soujouk",
+    "category": "Hot Appetizers",
+    "photo": "soujoukPhoto",
+    "price": 13.0,
+    "core": [
+      "لحمة السجق",
+      "عصير الحامض",
+      "زيت نباتي",
+      "فليفلة ملونة",
+      "بندورة كرزية"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Spicy, juicy soujouk sautéed with colorful peppers and cherry tomatoes for a lively, savory bite."
+  },
+  {
+    "id": "hot-appetizers__pomegranate-with-ras-asfour",
+    "name": "Pomegranate with Ras Asfour",
+    "category": "Hot Appetizers",
+    "photo": "pomegranateWithRasAsfourPhoto",
+    "price": 19.0,
+    "core": [
+      "رأس عصفور لحمة مكعبات",
+      "دبس الرمان"
+    ],
+    "removable": [
+      "صنوبر",
+      "بصل"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "nuts"
+      ],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Tender bites of beef glazed with tangy pomegranate and topped with toasted pine nuts for a rich, vibrant flavor."
+  },
+  {
+    "id": "hot-appetizers__beef-shawarma-plate",
+    "name": "Beef Shawarma Plate",
+    "category": "Hot Appetizers",
+    "price": 13.0,
+    "core": [
+      "لحمة شاورما مشرحة"
+    ],
+    "removable": [
+      "طرطور",
+      "بطاطا مقلية",
+      "كبيس",
+      "خبز"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten",
+        "sulfites_pickles"
+      ],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Tender spiced beef shawarma served with creamy tahini, crisp fries, pickles, and warm bread."
+  },
+  {
+    "id": "hot-appetizers__kebbeh-b-laban",
+    "name": "Kebbeh B Laban",
+    "category": "Hot Appetizers",
+    "photo": "kebbehBLabanPhoto",
+    "price": 12.0,
+    "core": [
+      "كبة مقلية",
+      "لبنية مطبوخة",
+      "صلصة نعنع وثوم",
+      "لوز صنوبري"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy",
+        "nuts"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Crispy kebbeh nestled in a warm, silky yogurt sauce with fragrant mint and garlic."
+  },
+  {
+    "id": "hot-appetizers__shish-barak",
+    "name": "Shish Barak",
+    "category": "Hot Appetizers",
+    "photo": "shishBarakPhoto",
+    "price": 12.0,
+    "core": [
+      "شيش برك",
+      "لبنية مطبوخة",
+      "صلصة نعنع وثوم",
+      "لوز صنوبري"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy",
+        "nuts"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "stewed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Delicate dumplings simmered in a warm, tangy yogurt sauce with fragrant mint and garlic."
+  },
+  {
+    "id": "hot-appetizers__provencal-shrimps",
+    "name": "Provencal Shrimps",
+    "category": "Hot Appetizers",
+    "price": 14.0,
+    "core": [
+      "قريدس"
+    ],
+    "removable": [
+      "ثوم",
+      "زيت زيتون",
+      "بندورة",
+      "أعشاب بروفنسال",
+      "خبز محمص"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [
+        "shellfish"
+      ],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Plump shrimp sautéed in a fragrant tomato and herb sauce, perfect for scooping up with toasted bread."
+  },
+  {
+    "id": "hot-appetizers__shrimps-with-ginger-and-honey",
+    "name": "Shrimps with Ginger & Honey",
+    "category": "Hot Appetizers",
+    "photo": "shrimpsWithGingerAndHoneyPhoto",
+    "price": 15.0,
+    "core": [
+      "قريدس 16/20",
+      "عسل",
+      "صويا",
+      "خلطة الزنجبيل والثوم",
+      "عجينة القلي",
+      "سمسم",
+      "بصل أخضر"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten",
+        "sesame",
+        "shellfish",
+        "soy"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 1,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Juicy shrimp glazed with a sweet honey-ginger sauce, with a lovely savory finish and gentle crunch."
+  },
+  {
+    "id": "hot-appetizers__shrimps-fatteh",
+    "name": "Shrimps Fatteh",
+    "category": "Hot Appetizers",
+    "photo": "shrimpsFattehPhoto",
+    "price": 15.0,
+    "core": [
+      "خبز مقلي",
+      "باذنجان",
+      "لبن فتة",
+      "زيت زيتون",
+      "مكسرات الفتة",
+      "كزبرة خضرا",
+      "خلطة الملح وزالبهار",
+      "قريدس 16/20",
+      "ثوم",
+      "طحين",
+      "بابريكا خشنة"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy",
+        "gluten",
+        "nuts",
+        "shellfish"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 1,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "A comforting shrimp fatteh layered with crisp bread and creamy sauce, finished with a warm, nutty crunch."
+  },
+  {
+    "id": "hot-appetizers__fawaregh-plate",
+    "name": "صحن فوارغ.",
+    "category": "Hot Appetizers",
+    "price": 13.0,
+    "core": [
+      "أمعاء (فوارغ) مشوية أو مقلية"
+    ],
+    "removable": [
+      "أرز محشي",
+      "بصل",
+      "ثوم"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "low",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "offal"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "A traditional plate of tender grilled or fried stuffed intestines, hearty and richly savory with fragrant rice inside."
+  },
+  {
+    "id": "hot-appetizers__eggplant-fatteh",
+    "name": "Eggplant Fatteh",
+    "category": "Hot Appetizers",
+    "photo": "eggplantFattehPhoto",
+    "price": 9.0,
+    "core": [
+      "خبز مقلي",
+      "باذنجان",
+      "لبن فتة",
+      "زيت زيتون",
+      "مكسرات الفتة",
+      "كزبرة خضرا",
+      "ملح"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy",
+        "gluten",
+        "nuts"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Creamy eggplant fatteh layered with crisp bread and finished with a bright, nutty touch."
+  },
+  {
+    "id": "hot-appetizers__beef-fatteh",
+    "name": "Beef Fatteh",
+    "category": "Hot Appetizers",
+    "photo": "beefFattehPhoto",
+    "price": 11.0,
+    "core": [
+      "خبز مقلي",
+      "حمص بليلة مسلوق",
+      "لبن فتة",
+      "زيت زيتون",
+      "مكسرات الفتة",
+      "نعنع يابس",
+      "لحمة مفرومة"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy",
+        "gluten",
+        "nuts"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "A hearty beef fatteh with creamy layers, crisp bread, and a satisfying savory finish."
+  },
+  {
+    "id": "hot-appetizers__hummus-fatteh",
+    "name": "Hummus Fatteh",
+    "category": "Hot Appetizers",
+    "photo": "hummusFattehPhoto",
+    "price": 9.0,
+    "core": [
+      "خبز مقلي",
+      "حمص بليلة مسلوق",
+      "لبن فتة",
+      "زيت زيتون",
+      "مكسرات الفتة",
+      "نعنع يابس",
+      "ملح"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy",
+        "gluten",
+        "nuts"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "A comforting hummus fatteh with creamy chickpeas, crisp bread, and a deliciously nutty finish."
+  },
+  {
+    "id": "hot-appetizers__chili-potato",
+    "name": "Chili Potato",
+    "category": "Hot Appetizers",
+    "photo": "chiliPotatoPhoto",
+    "price": 7.0,
+    "core": [
+      "بطاطا مكعبات مقلية",
+      "خلطة الحر والثوم",
+      "كزبرة",
+      "سماق",
+      "كزبرة للزينة"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 2,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Golden fried potato cubes tossed in a zesty chili-garlic dressing for a spicy, tangy bite."
+  },
+  {
+    "id": "hot-appetizers__french-fries",
+    "name": "French Fries",
+    "category": "Hot Appetizers",
+    "photo": "frenchFriesPhoto",
+    "price": 7.0,
+    "core": [
+      "بطاطا مقلية 8*8",
+      "ملح"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Classic golden fries that are crisp on the outside, fluffy inside, and lightly salted."
+  },
+  {
+    "id": "hot-appetizers__kebbeh-jar-with-walnuts",
+    "name": "Kebbeh Jar With Walnuts",
+    "category": "Hot Appetizers",
+    "photo": "kebbehJarWithWalnutsPhoto",
+    "price": 12.0,
+    "core": [
+      "كبة موردة",
+      "بطاطا تشيبس",
+      "بصل أخضر",
+      "نعنع",
+      "دبس الرمان",
+      "جوز"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided_corrected",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed_with_correction",
+      "ingredient_source": "menu_provided_corrected",
+      "allergens_locked": [
+        "nuts"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Crispy kebbeh served with a sweet-tangy drizzle, fresh herbs, and a satisfying walnut crunch."
+  },
+  {
+    "id": "hot-appetizers__cheese-sambousek",
+    "name": "Cheese Sambousek",
+    "category": "Hot Appetizers",
+    "photo": "cheeseSambousekPhoto",
+    "price": 7.0,
+    "core": [
+      "5 حبات من السمبوسك الجبنة",
+      "تشيبس"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "vegetarian",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Five golden cheese sambousek pastries with a crisp shell and warm, melty center."
+  },
+  {
+    "id": "hot-appetizers__grilled-chicken-liver",
+    "name": "Grilled Chicken Liver",
+    "category": "Hot Appetizers",
+    "price": 12.0,
+    "core": [
+      "سودة دجاج مشوية"
+    ],
+    "removable": [
+      "دبس الرمان",
+      "ثوم",
+      "عصير الحامض"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "offal",
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Tender grilled chicken liver with a bright tangy glaze and a rich, savory flavor."
+  },
+  {
+    "id": "hot-appetizers__beef-sambousek",
+    "name": "Beef Sambousek",
+    "category": "Hot Appetizers",
+    "photo": "beefSambousekPhoto",
+    "price": 8.5,
+    "core": [
+      "5 حبات من السمبوسك اللحمة",
+      "تشيبس"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Five crisp beef sambousek pastries filled with warmly seasoned, savory meat."
+  },
+  {
+    "id": "hot-appetizers__spinach-fatayer",
+    "name": "Spinach Fatayer",
+    "category": "Hot Appetizers",
+    "photo": "spinachFatayerPhoto",
+    "price": 6.0,
+    "core": [
+      "ٍ5 حبات من الفطاير المحشوة بخلطة السبانخ",
+      "بطاطا تشيبس"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Five freshly baked spinach pastries with a tender crust and a pleasantly tangy filling."
+  },
+  {
+    "id": "hot-appetizers__fried-cheese-rolls",
+    "name": "Fried Cheese Rolls",
+    "category": "Hot Appetizers",
+    "photo": "friedCheeseRollsPhoto",
+    "price": 7.0,
+    "core": [
+      "5 حبات من الرقائق المحشوة بخلطة الجبنة",
+      "بطاطا تشيبس"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "vegetarian",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Five golden fried cheese rolls with a delicate crunch and a warm, creamy center."
+  },
+  {
+    "id": "hot-appetizers__grilled-cheese-rolls",
+    "name": "Grilled Cheese Rolls",
+    "category": "Hot Appetizers",
+    "photo": "grilledCheeseRollsPhoto",
+    "price": 7.0,
+    "core": [
+      "5 حبات من الرقائق المحشوة بخلطة الجبنة",
+      "بطاطا تشيبس"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "vegetarian",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Five grilled cheese rolls with a lightly crisp exterior and a soft, savory filling."
+  },
+  {
+    "id": "hot-appetizers__fried-kebbeh",
+    "name": "Fried Kebbeh",
+    "category": "Hot Appetizers",
+    "price": 9.0,
+    "core": [
+      "5 حبات من كبة اللحم المقلية",
+      "بطاطا تشيبس"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Five golden fried kebbeh with a crisp shell and a richly savory, tender center."
+  },
+  {
+    "id": "hot-appetizers__kabab-with-cherry",
+    "name": "Kabab with Cherry",
+    "category": "Hot Appetizers",
+    "photo": "kababWithCherryPhoto",
+    "price": 16.0,
+    "core": [
+      "كباب لحمة",
+      "صلصة الكرز"
+    ],
+    "removable": [
+      "صنوبر"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "nuts"
+      ],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Juicy kebab paired with a luscious cherry sauce for a delicious sweet-and-savory contrast."
+  },
+  {
+    "id": "hot-appetizers__sefiha-half-dozen",
+    "name": "Sefiha Half Dozen",
+    "category": "Hot Appetizers",
+    "price": 5.0,
+    "core": [
+      "عجينة سفيحة",
+      "لحمة مفرومة",
+      "بندورة",
+      "بصل"
+    ],
+    "removable": [
+      "عصير الحامض"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Six small open-faced meat pastries with a tender crust and a bright, savory topping."
+  },
+  {
+    "id": "hot-appetizers__sefiha-dozen",
+    "name": "Sefiha Dozen",
+    "category": "Hot Appetizers",
+    "price": 9.0,
+    "core": [
+      "عجينة سفيحة",
+      "لحمة مفرومة",
+      "بندورة",
+      "بصل"
+    ],
+    "removable": [
+      "عصير الحامض"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "sharing_mezze"
+      ]
+    },
+    "description": "Twelve small open-faced meat pastries with a tender crust and a bright, savory topping."
+  },
+  {
+    "id": "salad__fattoush",
+    "name": "Fattoush",
+    "category": "Salad",
+    "price": 8.0,
+    "photo": "fattoushPhoto",
+    "core": [],
+    "removable": [
+      "خس",
+      "بندورة",
+      "خيار",
+      "فجل",
+      "بقلة",
+      "بصل أخضر",
+      "نعنع",
+      "بقدونس",
+      "خبز محمص",
+      "سماق"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "light_bite"
+      ]
+    },
+    "description": "A refreshing, crunchy salad with a bright tangy dressing and toasted bread for extra texture."
+  },
+  {
+    "id": "salad__tabbouleh",
+    "name": "Tabbouleh",
+    "category": "Salad",
+    "price": 8.0,
+    "photo": "tabboulehPhoto",
+    "core": [],
+    "removable": [
+      "بقدونس",
+      "برغل",
+      "بندورة",
+      "نعنع",
+      "بصل",
+      "عصير الحامض",
+      "زيت زيتون"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "light_bite"
+      ]
+    },
+    "description": "A bright, refreshing parsley and bulgur salad with a lively lemony finish."
+  },
+  {
+    "id": "salad__rocca",
+    "name": "Rocca",
+    "category": "Salad",
+    "price": 7.0,
+    "photo": "roccaPhoto",
+    "core": [],
+    "removable": [
+      "روكا",
+      "بصل",
+      "بندورة كرزية",
+      "صلصة خردل و حامض"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "mustard"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "light_bite"
+      ]
+    },
+    "description": "Peppery rocket and juicy cherry tomatoes come together with a tangy mustard-lemon dressing."
+  },
+  {
+    "id": "salad__rocca-beetroot",
+    "name": "Rocca BeetRoot",
+    "category": "Salad",
+    "price": 7.0,
+    "photo": "roccaBeetrootPhoto",
+    "core": [],
+    "removable": [
+      "روكا",
+      "شمندر",
+      "بصل",
+      "بندورة كرزية",
+      "صلصة خردل و حامض"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "mustard"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "light_bite"
+      ]
+    },
+    "description": "A fresh, colorful rocket salad with sweet earthy beetroot and a zesty mustard-lemon dressing."
+  },
+  {
+    "id": "salad__rocca-parmigiano",
+    "name": "Rocca Parmigiano",
+    "category": "Salad",
+    "price": 9.0,
+    "photo": "roccaParmigianoPhoto",
+    "core": [],
+    "removable": [
+      "روكا",
+      "فطر",
+      "جبنة بارميزان",
+      "بندورة كرزية",
+      "صلصة البلسميك"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "light_bite"
+      ]
+    },
+    "description": "Peppery rocket, mushrooms, and cherry tomatoes topped with Parmesan and a smooth balsamic dressing."
+  },
+  {
+    "id": "salad__chicken-caesar",
+    "name": "Chicken Caesar",
+    "category": "Salad",
+    "price": 15.0,
+    "photo": "chickenCaesarPhoto",
+    "core": [
+      "دجاج مشوي"
+    ],
+    "removable": [
+      "فطر",
+      "خس ايسبرغ",
+      "جبنة بارميزان",
+      "كروتون صلصة السيزر"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy",
+        "gluten"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "light_bite"
+      ]
+    },
+    "description": "Grilled chicken and crisp lettuce with a creamy Caesar dressing, crunchy croutons, and Parmesan."
+  },
+  {
+    "id": "salad__kale-quinoa",
+    "name": "Kale & Quinoa",
+    "category": "Salad",
+    "price": 15.0,
+    "photo": "kaleQuinoaPhoto",
+    "core": [
+      "صدر دجاج"
+    ],
+    "removable": [
+      "خس كيل",
+      "بندورة كرزية",
+      "شمندر",
+      "كينوا",
+      "فستق عبيد",
+      "جوز حب",
+      "رمان حب",
+      "صلصة الترياكي و الفستق"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "nuts"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "light_bite"
+      ]
+    },
+    "description": "A hearty, colorful salad with tender chicken, quinoa, beetroot, crunchy nuts, and a sweet-savory dressing."
+  },
+  {
+    "id": "salad__avocado-shrimps",
+    "name": "Avocado Shrimps",
+    "category": "Salad",
+    "price": 20.0,
+    "photo": "avocadoShrimpsPhoto",
+    "core": [
+      "قريدس"
+    ],
+    "removable": [
+      "ماسكولان",
+      "هليون",
+      "كواكامولي",
+      "صلصة كوكتيل",
+      "صلصة الخل و الكريما",
+      "بندورة كرزية",
+      "بندورة مجففة",
+      "فطر ساور كريم"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "shellfish"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "light_bite"
+      ]
+    },
+    "description": "Juicy shrimp and creamy avocado come together in a fresh, satisfying salad with bright, tangy flavors."
+  },
+  {
+    "id": "salad__ricotta-salmon-with-asparagus",
+    "name": "Ricotta Salmon With Asparagus",
+    "category": "Salad",
+    "price": 23.0,
+    "photo": "ricottaSalmonWithAsparagusPhoto",
+    "core": [
+      "سالمون مدخن",
+      "أفوكا"
+    ],
+    "removable": [
+      "خلطة جبنة الريكوتا",
+      "ماسكولان",
+      "جوز",
+      "بندورة كرزية",
+      "هليون",
+      "كابر",
+      "غريب فروت",
+      "بصل احمر",
+      "خبز سناك",
+      "صلصة الزنجبيل و الليمون"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "fish"
+      ],
+      "allergens_removable": [
+        "dairy",
+        "gluten",
+        "nuts"
+      ],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "light_bite"
+      ]
+    },
+    "description": "A refined salad of smoky salmon, creamy ricotta, avocado, asparagus, and grapefruit with a fresh ginger-citrus dressing."
+  },
+  {
+    "id": "salad__beetroot-salad",
+    "name": "Beetroot Salad",
+    "category": "Salad",
+    "price": 9.0,
+    "photo": "beetrootSaladPhoto",
+    "core": [],
+    "removable": [
+      "زعتر أخضر",
+      "شمندر",
+      "بقلة",
+      "بندورة كرزية",
+      "صلصة الطرطور بالعسل",
+      "صلصة بلزميك بالرمان"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "raw_cold",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "light",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "light_bite"
+      ]
+    },
+    "description": "Sweet earthy beetroot and fresh greens are lifted by honeyed tartar and pomegranate-balsamic dressings."
+  },
+  {
+    "id": "salad__green-chicken",
+    "name": "Green Chicken",
+    "category": "Salad",
+    "price": 14.0,
+    "photo": "greenChickenPhoto",
+    "core": [
+      "دجاج مشوي"
+    ],
+    "removable": [
+      "خلطة ماسكولان",
+      "جبنة شلل",
+      "بندورة كرزية",
+      "جوز",
+      "صلصة الاعشاب"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy",
+        "nuts"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "light_bite"
+      ]
+    },
+    "description": "Tender grilled chicken and fresh greens are finished with creamy cheese, toasted walnuts, and a fragrant herb dressing."
+  },
+  {
+    "id": "italian-dishes__pollo-al-forno",
+    "name": "Pollo al-Forno",
+    "category": "Italian Dishes",
+    "price": 24.0,
+    "photo": "polloAlFornoPhoto",
+    "core": [
+      "صدر دجاج"
+    ],
+    "removable": [
+      "صلصة البشاميل بالسبانخ",
+      "جبنة موزاريلا",
+      "كريما",
+      "فطر",
+      "خضار رتاتوي",
+      "بطاطا ودجز"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Oven-baked chicken in a creamy spinach sauce with melted mozzarella, served with ratatouille vegetables and crispy potato wedges."
+  },
+  {
+    "id": "italian-dishes__scalopini-chicken",
+    "name": "Scalopini Chicken",
+    "category": "Italian Dishes",
+    "price": 24.0,
+    "photo": "scalopiniChickenPhoto",
+    "core": [
+      "صدر دجاج اسكالوب",
+      "سباغيتي"
+    ],
+    "removable": [
+      "صلصة البومودورو",
+      "جبنة بارميزان",
+      "جبنة موزاريلا",
+      "كريما",
+      "صلصة البيستو",
+      "بندورة كرزية",
+      "خلطة ماسكولان",
+      "صلصة بلسميك"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Tender chicken with spaghetti in rich tomato and pesto sauces, finished with melted cheeses and a fresh balsamic salad."
+  },
+  {
+    "id": "italian-dishes__italian-steak",
+    "name": "Italian Steak",
+    "category": "Italian Dishes",
+    "price": 36.0,
+    "photo": "italianSteakPhoto",
+    "core": [
+      "فيليه بقر مشوي"
+    ],
+    "removable": [
+      "كريما",
+      "جبنة بارميزان",
+      "جبنة موزاريلا",
+      "فطر",
+      "خضار سوتيه",
+      "بطاطا مشوية"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "beef"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Juicy grilled beef fillet with creamy Parmesan sauce, mushrooms, sautéed vegetables, and roasted potatoes."
+  },
+  {
+    "id": "italian-dishes__shrimp-spaghetti-pomodoro",
+    "name": "Shrimp Spaghetti Pomodoro",
+    "category": "Italian Dishes",
+    "price": 24.0,
+    "photo": "shrimpSpaghettiPomodoroPhoto",
+    "core": [
+      "سباغيتي",
+      "قريدس"
+    ],
+    "removable": [
+      "صلصة البومودورو",
+      "جبنة بارميزان",
+      "عجينة شاش"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten",
+        "shellfish"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Spaghetti and succulent shrimp in a bright tomato sauce, finished with Parmesan and a delicate crisp garnish."
+  },
+  {
+    "id": "italian-dishes__penne-arrabbiata",
+    "name": "Penne Arrabbiata",
+    "category": "Italian Dishes",
+    "price": 16.0,
+    "photo": "penneArrabbiataPhoto",
+    "core": [
+      "بيني"
+    ],
+    "removable": [
+      "صلصة البندورة",
+      "صلصة الحر",
+      "جبنة بارميزان",
+      "بندورة كرزية"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Penne tossed in a bold, spicy tomato sauce with cherry tomatoes and a touch of Parmesan."
+  },
+  {
+    "id": "italian-dishes__fettuccine-al-pollo",
+    "name": "Fettuccine AL Pollo",
+    "category": "Italian Dishes",
+    "price": 20.0,
+    "photo": "fettuccineAlPolloPhoto",
+    "core": [
+      "فتوتشيني",
+      "صدر دجاج"
+    ],
+    "removable": [
+      "كريما",
+      "جبنة بارميزان",
+      "صلصة البيستو",
+      "فطر",
+      "عجينة شاش"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Creamy fettuccine with tender chicken, mushrooms, pesto, and Parmesan for a rich, comforting bite."
+  },
+  {
+    "id": "italian-dishes__shrimp-fettuccine",
+    "name": "Shrimp Fettuccine",
+    "category": "Italian Dishes",
+    "price": 20.0,
+    "photo": "shrimpFettuccinePhoto",
+    "core": [
+      "قريدس",
+      "باستا فتوتشيني"
+    ],
+    "removable": [
+      "فطر",
+      "كريم فريش",
+      "صوص بيستو",
+      "جبنة بارميزان"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten",
+        "shellfish"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Silky fettuccine with succulent shrimp and mushrooms in a creamy pesto sauce, finished with Parmesan."
+  },
+  {
+    "id": "mashawi__boneless-chicken",
+    "name": "Boneless Chicken",
+    "category": "Mashawi",
+    "price": 20.0,
+    "photo": "bonelessChickenPhoto",
+    "core": [
+      "صدر دجاج مسحب عالفحم"
+    ],
+    "removable": [
+      "بطاطا مقلية",
+      "ثوم",
+      "ثوم حر",
+      "كبيس"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "sulfites_pickles"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Juicy boneless chicken grilled over charcoal, served with golden fries, garlicky sauce, and tangy pickles."
+  },
+  {
+    "id": "mashawi__grilled-chicken-wings",
+    "name": "Grilled Chicken Wings",
+    "category": "Mashawi",
+    "price": 15.0,
+    "photo": "grilledChickenWingsPhoto",
+    "core": [
+      "جوانح دجاج"
+    ],
+    "removable": [
+      "بيواز",
+      "خبز مثوم",
+      "بطاطا مقلية",
+      "بصل مشوي",
+      "حر مشوي",
+      "حامض بالشاش"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Smoky grilled chicken wings served with fries, grilled onion and chili, garlicky bread, and a squeeze of lemon."
+  },
+  {
+    "id": "mashawi__kafta-arayes",
+    "name": "Kafta Arayes",
+    "category": "Mashawi",
+    "price": 13.0,
+    "photo": "kaftaArayesPhoto",
+    "core": [
+      "خلطة الكفتة"
+    ],
+    "removable": [
+      "خبز سميك",
+      "بيواز",
+      "حامض بالشاش"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Grilled kafta tucked into thick toasted bread, served with onion and lemon for a juicy, savory bite."
+  },
+  {
+    "id": "mashawi__grilled-kafta",
+    "name": "Grilled Kafta",
+    "category": "Mashawi",
+    "price": 20.0,
+    "photo": "grilledKaftaPhoto",
+    "core": [
+      "كفتة"
+    ],
+    "removable": [
+      "بيواز",
+      "بصل مشوي",
+      "بندورة",
+      "حر أخضر",
+      "خبز أنطكلي"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Juicy, well-seasoned kafta grilled until lightly smoky, served with warm bread and charred vegetables for wrapping and dipping."
+  },
+  {
+    "id": "mashawi__grilled-beef-fillet",
+    "name": "Grilled Beef Fillet",
+    "category": "Mashawi",
+    "price": 28.0,
+    "photo": "grilledBeefFilletPhoto",
+    "core": [
+      "لحمة شقف"
+    ],
+    "removable": [
+      "بيواز",
+      "بصل مشوي",
+      "بندورة",
+      "حر أخضر",
+      "خبز صغير",
+      "خبز أنطكلي"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Tender grilled beef with a delicious smoky edge, paired with warm bread and classic grilled vegetables."
+  },
+  {
+    "id": "mashawi__red-or-white-tawouk",
+    "name": "Red or White Tawouk",
+    "category": "Mashawi",
+    "price": 20.0,
+    "photo": "redOrWhiteTawoukPhoto",
+    "core": [
+      "شيش طاووق"
+    ],
+    "removable": [
+      "خبز صغير",
+      "بصل مشوي",
+      "بندورة",
+      "حر أخضر",
+      "خس مفروم",
+      "خبز مثوم"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "light",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Succulent grilled tawouk with a choice of red or white seasoning, served with warm bread, fresh salad, and a creamy garlic dip."
+  },
+  {
+    "id": "mashawi__mixed-grilled",
+    "name": "Mixed Grilled",
+    "category": "Mashawi",
+    "price": 26.0,
+    "photo": "mixedGrilledPhoto",
+    "core": [
+      "شيش طاووق أحمر",
+      "شيش طاووق أبيض",
+      "لحمة شقف",
+      "كفتة"
+    ],
+    "removable": [
+      "خبز صغير",
+      "بيواز",
+      "بصل مشوي",
+      "بندورة",
+      "حر أخضر",
+      "بيواز",
+      "خبز مثوم"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "egg"
+      ],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "meat",
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "A satisfying mix of grilled tawouk, beef, and kafta, with smoky vegetables, warm bread, and garlic sauce on the side."
+  },
+  {
+    "id": "mashawi__1kg-grilled-tawouk",
+    "name": "1KG Grilled Tawouk",
+    "category": "Mashawi",
+    "price": 55.0,
+    "photo": "redOrWhiteTawoukPhoto",
+    "core": [
+      "شيش طاووق"
+    ],
+    "removable": [
+      "خبز صغير",
+      "بصل مشوي",
+      "بندورة",
+      "حر أخضر",
+      "خس مفروم",
+      "بطاطا مقلية",
+      "خبز مثوم 4علب توم"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "group_sharing",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "A generous platter of juicy grilled tawouk with warm bread, fresh salad, crispy fries, grilled vegetables, and garlic dip."
+  },
+  {
+    "id": "mashawi__1kg-grilled-kafta",
+    "name": "1KG Grilled Kafta",
+    "category": "Mashawi",
+    "price": 55.0,
+    "photo": "grilledKaftaPhoto",
+    "core": [
+      "كفتة"
+    ],
+    "removable": [
+      "بيواز",
+      "بصل مشوي",
+      "بندورة",
+      "حر أخضر",
+      "خبز أنطكلي"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "group_sharing",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "A hearty serving of juicy, smoky kafta with warm bread and grilled vegetables made for sharing."
+  },
+  {
+    "id": "mashawi__1kg-mixed-grills",
+    "name": "1KG Mixed Grills",
+    "category": "Mashawi",
+    "price": 65.0,
+    "photo": "mixedGrilledPhoto",
+    "core": [
+      "شيش طاووق أحمر",
+      "شيش طاووق أبيض",
+      "لحمة شقف",
+      "كفتة"
+    ],
+    "removable": [
+      "خبز صغير",
+      "بيواز",
+      "بصل مشوي",
+      "بندورة",
+      "حر أخضر",
+      "خس مفروم",
+      "خبز مثوم"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "egg"
+      ],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "meat",
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "light",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "group_sharing",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "A generous feast of tawouk, beef, and kafta, served with warm bread, fresh salad, grilled vegetables, and garlic sauce."
+  },
+  {
+    "id": "mashawi__1kg-grilled-meat",
+    "name": "1Kg Grilled Meat",
+    "category": "Mashawi",
+    "price": 70.0,
+    "photo": "grilledBeefFilletPhoto",
+    "core": [
+      "لحم شقف"
+    ],
+    "removable": [
+      "خبز صغير",
+      "بصل مشوي",
+      "بندورة",
+      "حر أخضر",
+      "خس مفروم",
+      "بيواز"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "light",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "group_sharing",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Tender, smoky grilled beef served in a generous platter with warm bread, fresh salad, and grilled vegetables."
+  },
+  {
+    "id": "mashawi__mixed-grills-with-lamb-chops",
+    "name": "Mixed Grills With Lamb Chops",
+    "category": "Mashawi",
+    "price": 68.0,
+    "photo": "mixedGrillsWithLambChopsPhoto",
+    "core": [
+      "شقف لحمة 3 سياخ",
+      "ريش غنم 3 حبات",
+      "طاووق احمر 2 اسياخ",
+      "طاووق ابيض 1 سيخ",
+      "كفتة لحمة 3 اسياخ"
+    ],
+    "removable": [
+      "بيواز",
+      "بندورة وبصل مشوي",
+      "توم",
+      "خبز حار"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "egg"
+      ],
+      "allergens_removable": [
+        "gluten"
+      ],
+      "protein_type": [
+        "lamb",
+        "meat",
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "A feast of mixed grills with tender lamb chops, juicy tawouk, beef, and kafta, served with warm bread and grilled vegetables."
+  },
+  {
+    "id": "mashawi__grilled-lamb-chops",
+    "name": "Grilled Lamb Chops",
+    "category": "Mashawi",
+    "price": 39.0,
+    "core": [
+      "ريش غنم مشوية"
+    ],
+    "removable": [
+      "ثوم",
+      "زيت زيتون",
+      "عصير الحامض"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "lamb"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Tender lamb chops grilled until beautifully charred, finished with a bright citrus and garlic touch."
+  },
+  {
+    "id": "main-dishes__mushroom-steak",
+    "name": "Mushroom Steak",
+    "category": "Main Dishes",
+    "price": 30.0,
+    "photo": "mushroomSteakPhoto",
+    "core": [
+      "فيليه بقر مشوي"
+    ],
+    "removable": [
+      "صلصة الكريما",
+      "فطر",
+      "بطاطا مقلية",
+      "خضار سوتيه"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "beef"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "A tender grilled beef fillet covered in creamy mushroom sauce, served with golden fries and sautéed vegetables."
+  },
+  {
+    "id": "main-dishes__pepper-steak",
+    "name": "Pepper Steak",
+    "category": "Main Dishes",
+    "price": 28.0,
+    "photo": "pepperSteakPhoto",
+    "core": [
+      "فيليه بقر مشوي",
+      "بهار"
+    ],
+    "removable": [
+      "صلصة الكريما",
+      "بطاطا مقلية",
+      "خضار سوتيه"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "beef"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 1,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Juicy grilled beef fillet in a smooth pepper cream sauce, accompanied by crispy fries and sautéed vegetables."
+  },
+  {
+    "id": "main-dishes__roast-beef",
+    "name": "Roast Beef",
+    "category": "Main Dishes",
+    "price": 24.0,
+    "photo": "roastBeefPhoto",
+    "core": [
+      "روستو بقر"
+    ],
+    "removable": [
+      "صلصة الديمي غلاس",
+      "خضار سوتيه",
+      "بطاطا بيريه"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "beef",
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Tender roast beef with rich demi-glace sauce, smooth mashed potatoes, and gently sautéed vegetables."
+  },
+  {
+    "id": "main-dishes__mushroom-chicken",
+    "name": "Mushroom Chicken",
+    "category": "Main Dishes",
+    "price": 23.0,
+    "photo": "mushroomChickenPhoto",
+    "core": [
+      "صدر دجاج"
+    ],
+    "removable": [
+      "فطر",
+      "كريما",
+      "بطاطا مقلية",
+      "خضار سوتيه"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Tender chicken in a creamy mushroom sauce, served with crispy fries and sautéed vegetables."
+  },
+  {
+    "id": "main-dishes__pepper-chicken",
+    "name": "Pepper Chicken",
+    "category": "Main Dishes",
+    "price": 21.5,
+    "photo": "pepperChickenPhoto",
+    "core": [
+      "صدر دجاج"
+    ],
+    "removable": [
+      "بهار اسود كسر",
+      "كريما",
+      "بطاطا مقلية",
+      "خضار سوتيه"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Juicy chicken in a creamy cracked-pepper sauce, paired with golden fries and sautéed vegetables."
+  },
+  {
+    "id": "main-dishes__carciofi-chicken",
+    "name": "Carciofi Chicken",
+    "category": "Main Dishes",
+    "price": 24.0,
+    "photo": "carciofiChickenPhoto",
+    "core": [
+      "صدر دجاج"
+    ],
+    "removable": [
+      "خردل اللانسيان",
+      "خردل ديجون",
+      "ارضي شوكي",
+      "كريما",
+      "بطاطا مقلية",
+      "خضار سوتيه"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy",
+        "mustard"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Tender chicken in a creamy mustard sauce with artichokes, served with crispy fries and sautéed vegetables."
+  },
+  {
+    "id": "main-dishes__tandoori-chicken",
+    "name": "Tandoori Chicken",
+    "category": "Main Dishes",
+    "price": 20.0,
+    "photo": "tandooriChickenPhoto",
+    "core": [
+      "صدر دجاج بنكهة التندوري",
+      "رز أبيض"
+    ],
+    "removable": [
+      "خضار سوتيه"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "egg"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Tender chicken with warm tandoori flavor, served with fluffy white rice and sautéed vegetables."
+  },
+  {
+    "id": "main-dishes__escalope-chicken",
+    "name": "Escalope Chicken",
+    "category": "Main Dishes",
+    "price": 19.0,
+    "photo": "escalopeChickenPhoto",
+    "core": [
+      "صدر دجاج اسكالوب",
+      "خلطة ماسكلان"
+    ],
+    "removable": [
+      "بطاطا مقلية",
+      "سلطة كولسلو",
+      "جبنة تشدر",
+      "صلصة بلزميك"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Crispy chicken escalope with fresh greens, cheddar, and a tangy balsamic finish, served with golden fries."
+  },
+  {
+    "id": "main-dishes__cordon-bleu",
+    "name": "Cordon Bleu",
+    "category": "Main Dishes",
+    "price": 23.0,
+    "photo": "cordonBleuPhoto",
+    "core": [
+      "قطعتين صدر دجاج مقلي محشي بالجبن والحبش والفطر"
+    ],
+    "removable": [
+      "سلطة كولسلو",
+      "بطاطا مقلية",
+      "صلصة الخردل",
+      "العسل",
+      "صلصة كوكتيل",
+      "خلطة ماسكولان",
+      "صلصة بلزميك"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "mustard"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Golden fried chicken filled with a savory center, served with crunchy slaw, fries, and a choice of creamy dipping sauces."
+  },
+  {
+    "id": "main-dishes__chicken-nachos",
+    "name": "Chicken Nachos",
+    "category": "Main Dishes",
+    "price": 20.0,
+    "photo": "chickenNachosPhoto",
+    "core": [
+      "صدر دجاج"
+    ],
+    "removable": [
+      "صلصة كواكامولي تقدم مع بطاطا دوريتوس",
+      "ساور كريم",
+      "جبنة تشدر"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Crispy nachos topped with tender chicken, creamy guacamole, cool sour cream, and melted cheddar for a fun, satisfying bite."
+  },
+  {
+    "id": "main-dishes__koussa-ablama",
+    "name": "Koussa Ablama",
+    "category": "Main Dishes",
+    "price": 18.0,
+    "core": [
+      "كوسا محشي لحمة وأرز"
+    ],
+    "removable": [
+      "صلصة البندورة",
+      "صنوبر"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy",
+        "nuts"
+      ],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Tender stuffed zucchini served in a rich tomato sauce, with a lovely nutty finish."
+  },
+  {
+    "id": "main-dishes__laban-immo-with-lamb-shanks",
+    "name": "Laban Immo with Lamb Shanks",
+    "category": "Main Dishes",
+    "price": 32.0,
+    "photo": "labanImmoWithLambShanksPhoto",
+    "core": [
+      "لبن إمو مع موزات غنم"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "lamb"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Slow-cooked lamb shanks in a smooth, tangy sauce for a comforting and hearty bite."
+  },
+  {
+    "id": "main-dishes__koussa-warak-enab-with-lamb-chops",
+    "name": "Koussa&Warak Enab With Lamb Chops",
+    "category": "Main Dishes",
+    "price": 28.0,
+    "core": [
+      "كوسا محشي",
+      "ورق عنب محشي",
+      "ريش غنم"
+    ],
+    "removable": [
+      "صلصة البندورة",
+      "لبن"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "lamb"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "A generous platter of tender stuffed zucchini and vine leaves with juicy lamb chops and a rich, savory sauce."
+  },
+  {
+    "id": "sea-food__mushroom-shrimps",
+    "name": "Mushroom Shrimps",
+    "category": "Sea Food",
+    "price": 23.0,
+    "photo": "mushroomShrimpsPhoto",
+    "core": [
+      "قريدس",
+      "الأرز"
+    ],
+    "removable": [
+      "الكريما",
+      "الفطر",
+      "خضار سوتيه"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "shellfish"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Succulent shrimp in a silky creamy mushroom sauce, served with rice and crisp sautéed vegetables."
+  },
+  {
+    "id": "sea-food__thai-butter-shrimps",
+    "name": "Thai Butter Shrimps",
+    "category": "Sea Food",
+    "price": 29.0,
+    "photo": "thaiButterShrimpsPhoto",
+    "core": [
+      "قريدس",
+      "لوبيا",
+      "أرز أبيض",
+      "جزر",
+      "بازيلاء"
+    ],
+    "removable": [
+      "ثاي باتر صوص",
+      "بطاطا حلوة مشوية"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "egg",
+        "shellfish"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Juicy shrimp glazed in a gently spiced Thai butter sauce, paired with rice, vegetables, and roasted sweet potato."
+  },
+  {
+    "id": "sea-food__shrimps-pan",
+    "name": "Shrimps Pané",
+    "category": "Sea Food",
+    "price": 20.0,
+    "photo": "shrimpsPanPhoto",
+    "core": [
+      "قريدس مقلي"
+    ],
+    "removable": [
+      "بطاطا مقلية",
+      "سلطة روسية",
+      "صلصة الترتار",
+      "صلصة كوكتيل"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "shellfish"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Crispy golden shrimp served with fries, refreshing Russian salad, and creamy dipping sauces."
+  },
+  {
+    "id": "sea-food__grilled-salmon-with-spinach",
+    "name": "Grilled Salmon with Spinach",
+    "category": "Sea Food",
+    "price": 34.0,
+    "photo": "grilledSalmonWithSpinachPhoto",
+    "core": [
+      "فيليه سالمون مشوي"
+    ],
+    "removable": [
+      "صلصة البشاميل",
+      "السبانخ",
+      "بروكولي",
+      "هليون",
+      "بطاطا (ودجز أو بوريه أو مقلية)"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "fish"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "A perfectly grilled salmon fillet with creamy spinach and a choice of comforting potato sides and greens."
+  },
+  {
+    "id": "sea-food__meuni-re-creamy-fish",
+    "name": "Meunière Creamy Fish",
+    "category": "Sea Food",
+    "price": 25.0,
+    "photo": "meuniereCreamyFishPhoto",
+    "core": [
+      "فيليه هامور مقلي"
+    ],
+    "removable": [
+      "صلصة الكريما",
+      "بروكولي",
+      "هليون",
+      "بطاطا (بيريه أو ودجز أو مقلية)"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "fish"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "fried",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Golden-fried fish fillet topped with a smooth cream sauce and served with fresh vegetables and your choice of potato side."
+  },
+  {
+    "id": "sea-food__royal-grilled-shrimps",
+    "name": "Royal Grilled Shrimps",
+    "category": "Sea Food",
+    "price": 35.0,
+    "core": [
+      "قريدس ملكي مشوي"
+    ],
+    "removable": [
+      "زبدة",
+      "ثوم",
+      "عصير الحامض"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [
+        "shellfish"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Plump grilled shrimp finished with buttery garlic and a bright squeeze of lemon."
+  },
+  {
+    "id": "sea-food__grilled-salmon-with-lemon",
+    "name": "Grilled Salmon with Lemon",
+    "category": "Sea Food",
+    "price": 32.0,
+    "photo": "grilledSalmonWithLemonPhoto",
+    "core": [
+      "سالمون مشوي"
+    ],
+    "removable": [
+      "صلصة الليمون",
+      "بروكولي",
+      "هليون",
+      "بطاطا (ودجز أو بيريه أو مقلية)"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "fish"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Tender grilled salmon with a fresh lemon sauce, green vegetables, and your choice of potato side."
+  },
+  {
+    "id": "pizza__margherita",
+    "name": "Margherita",
+    "category": "Pizza",
+    "price": 12.0,
+    "photo": "margheritaPhoto",
+    "core": [
+      "عجينة البيتزا الشهيرة"
+    ],
+    "removable": [
+      "جبنة موزريلا",
+      "صلصة البيتزا",
+      "أوريغانو",
+      "جبنة بارميزان",
+      "حبق طازج"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable"
+      ],
+      "occasion_tags": [
+        "casual_main"
+      ]
+    },
+    "description": "A classic pizza with a crisp, airy crust, rich tomato flavor, stretchy cheese, and fresh basil."
+  },
+  {
+    "id": "pizza__pepperoni",
+    "name": "Pepperoni",
+    "category": "Pizza",
+    "price": 14.0,
+    "photo": "pepperoniPhoto",
+    "core": [
+      "عجينة البيتزا الشهيرة"
+    ],
+    "removable": [
+      "جبنة موزريلا",
+      "صلصة البيتزا",
+      "أوريغانو",
+      "بيبروني",
+      "جبنة بارميزان",
+      "حبق طازج"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "meat"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "casual_main"
+      ]
+    },
+    "description": "A classic cheesy pizza topped with savory pepperoni, fragrant herbs, and a crisp golden crust."
+  },
+  {
+    "id": "pizza__pizza-vegetarian-capriciosa",
+    "name": "Pizza Vegetarian Capriciosa",
+    "category": "Pizza",
+    "price": 14.0,
+    "photo": "pizzaVegetarianCapriciosaPhoto",
+    "core": [
+      "عجينة البيتزا الشهيرة",
+      "كوسا"
+    ],
+    "removable": [
+      "جبنة موزريلا",
+      "صلصة البيتزا",
+      "أوريغانو",
+      "فطر",
+      "فليفلة حمرا",
+      "بصل",
+      "حبق طازج",
+      "جبنة بارميزان",
+      "باذنجان"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": true,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable"
+      ],
+      "occasion_tags": [
+        "casual_main"
+      ]
+    },
+    "description": "A colorful vegetable-loaded pizza with melted cheese, roasted flavors, and a wonderfully crisp crust."
+  },
+  {
+    "id": "pizza__shrimps-pizza",
+    "name": "Shrimps Pizza",
+    "category": "Pizza",
+    "price": 22.0,
+    "photo": "shrimpsPizzaPhoto",
+    "core": [
+      "عجينة البيتزا الشهيرة",
+      "قريدس"
+    ],
+    "removable": [
+      "جبنة موزريلا",
+      "صلصة البيتزا",
+      "أوريغانو",
+      "جبنة بارميزان",
+      "حبق طازج"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten",
+        "shellfish"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "seafood"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "casual_main"
+      ]
+    },
+    "description": "A light and savory pizza topped with tender shrimp, melted cheese, fragrant herbs, and a crisp crust."
+  },
+  {
+    "id": "pizza__ricotta-fiorentina",
+    "name": "Ricotta Fiorentina",
+    "category": "Pizza",
+    "price": 15.0,
+    "photo": "ricottaFiorentinaPhoto",
+    "core": [
+      "عجينة البيتزا الشهيرة"
+    ],
+    "removable": [
+      "جبنة موزريلا",
+      "صلصة البيتزا",
+      "فطر",
+      "أوريغانو",
+      "حشوة ريكوتا السبانخ",
+      "جبنة بارميزان",
+      "حبق طازج"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable"
+      ],
+      "occasion_tags": [
+        "casual_main"
+      ]
+    },
+    "description": "A creamy, comforting pizza with spinach ricotta filling, mushrooms, melted cheese, and fresh basil."
+  },
+  {
+    "id": "rice__mansaf-beef-rice",
+    "name": "Mansaf Beef Rice",
+    "category": "Rice",
+    "price": 30.0,
+    "photo": "mansafBeefRicePhoto",
+    "core": [
+      "أرز منسف",
+      "موزات غنم بعظمه"
+    ],
+    "removable": [
+      "دمي غلاس",
+      "مكسرات",
+      "سلطة عربية",
+      "لبن"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy",
+        "nuts"
+      ],
+      "protein_type": [
+        "lamb"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Fragrant mansaf rice served with tender lamb shank, rich savory sauce, crunchy nuts, and fresh salad."
+  },
+  {
+    "id": "rice__mansaf-chicken-rice",
+    "name": "Mansaf Chicken Rice",
+    "category": "Rice",
+    "price": 22.0,
+    "photo": "mansafChickenRicePhoto",
+    "core": [
+      "أرز منسف",
+      "دجاج مشوي"
+    ],
+    "removable": [
+      "دمي غلاس",
+      "مكسرات",
+      "سلطة عربية",
+      "لبن"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy",
+        "nuts"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Flavorful mansaf rice paired with juicy grilled chicken, rich sauce, crunchy nuts, and fresh salad."
+  },
+  {
+    "id": "rice__mandi-rice-chicken",
+    "name": "Mandi Rice Chicken",
+    "category": "Rice",
+    "price": 22.0,
+    "photo": "mandiRiceChickenPhoto",
+    "core": [
+      "أرز مندي",
+      "دجاج مشوي"
+    ],
+    "removable": [
+      "صلصة دقوس",
+      "مكسرات",
+      "سلطة عربية",
+      "لبن"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy",
+        "nuts"
+      ],
+      "protein_type": [
+        "chicken"
+      ],
+      "cooking_method": "grilled",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course"
+      ]
+    },
+    "description": "Aromatic mandi rice with smoky grilled chicken, spicy dakkous sauce, crunchy nuts, and fresh salad."
+  },
+  {
+    "id": "rice__mandi-rice-beef",
+    "name": "Mandi Rice Beef",
+    "category": "Rice",
+    "price": 30.0,
+    "photo": "mandiRiceBeefPhoto",
+    "core": [
+      "أرز مندي",
+      "موزات غنم بعظمه"
+    ],
+    "removable": [
+      "صلصة دقوس",
+      "مكسرات",
+      "سلطة عربية",
+      "لبن"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [
+        "dairy",
+        "nuts"
+      ],
+      "protein_type": [
+        "lamb"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "main_course",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "Fragrant mandi rice served with tender lamb shank, spicy dakkous sauce, crunchy nuts, and fresh salad."
+  },
+  {
+    "id": "dessert__pain-perdu",
+    "name": "Pain Perdu",
+    "category": "Dessert",
+    "price": 13.0,
+    "core": [
+      "خبز",
+      "بيض",
+      "حليب",
+      "سكر"
+    ],
+    "removable": [
+      "قشطة",
+      "عسل",
+      "فواكه"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [
+        "egg",
+        "gluten"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "Golden French toast topped with smooth cream, honey, and fresh fruit for a warm, indulgent finish."
+  },
+  {
+    "id": "dessert__cheese-mouwaradeh",
+    "name": "Cheese Mouwaradeh",
+    "category": "Dessert",
+    "price": 12.0,
+    "core": [
+      "جبنة حلوة",
+      "قطر"
+    ],
+    "removable": [
+      "فستق حلبي",
+      "سمسم"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [
+        "dairy"
+      ],
+      "allergens_removable": [
+        "nuts",
+        "sesame"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A warm, sweet cheese dessert with a soft, chewy texture and a fragrant syrupy finish."
+  },
+  {
+    "id": "dessert__san-sebastian-cheesecake",
+    "name": "San Sebastian Cheesecake",
+    "category": "Dessert",
+    "price": 9.0,
+    "core": [
+      "جبنة كريمية",
+      "بيض",
+      "كريما",
+      "سكر"
+    ],
+    "removable": [],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [
+        "dairy",
+        "egg"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A beautifully baked cheesecake with a caramelized top and an exceptionally creamy center."
+  },
+  {
+    "id": "dessert__cheesecake",
+    "name": "Cheesecake",
+    "category": "Dessert",
+    "price": 9.0,
+    "core": [
+      "جبنة كريمية",
+      "بسكويت",
+      "سكر",
+      "بيض"
+    ],
+    "removable": [
+      "صلصة فواكه"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [
+        "dairy",
+        "egg"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A smooth, classic cheesecake with a buttery base and a bright fruit topping."
+  },
+  {
+    "id": "dessert__chocolate-fondant",
+    "name": "Chocolate Fondant",
+    "category": "Dessert",
+    "price": 10.0,
+    "core": [
+      "شوكولا",
+      "زبدة",
+      "بيض",
+      "سكر",
+      "طحين"
+    ],
+    "removable": [
+      "آيس كريم فانيلا"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A rich chocolate cake that opens to a warm, gooey center, served with cool vanilla ice cream."
+  },
+  {
+    "id": "dessert__nutella-crepe",
+    "name": "Nutella Crepe",
+    "category": "Dessert",
+    "price": 8.0,
+    "core": [
+      "كريب",
+      "نوتيلا"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy",
+        "gluten",
+        "nuts"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A soft, delicate crepe generously filled with smooth, indulgent Nutella."
+  },
+  {
+    "id": "dessert__lady-crepe",
+    "name": "Lady Crepe",
+    "category": "Dessert",
+    "price": 8.0,
+    "core": [
+      "كريب"
+    ],
+    "removable": [
+      "شوكولا بيضاء",
+      "شوكولا",
+      "فراولة",
+      "موز"
+    ],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten"
+      ],
+      "allergens_removable": [
+        "dairy",
+        "egg"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A soft crepe layered with chocolate, fresh fruit, and a luscious sweet finish."
+  },
+  {
+    "id": "dessert__oreo-crepe",
+    "name": "Oreo Crepe",
+    "category": "Dessert",
+    "price": 8.0,
+    "core": [
+      "كريب",
+      "أوريو"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "dairy",
+        "gluten",
+        "soy"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A tender crepe filled with creamy Oreo goodness for a fun chocolatey treat."
+  },
+  {
+    "id": "dessert__lotus-crepe",
+    "name": "Lotus Crepe",
+    "category": "Dessert",
+    "price": 8.0,
+    "core": [
+      "كريب",
+      "لوتس"
+    ],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "confirmed",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [
+        "gluten"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A warm, delicate crepe with the sweet caramelized flavor of Lotus biscuits."
+  },
+  {
+    "id": "dessert__ghazli-cup",
+    "name": "Ghazli Cup",
+    "category": "Dessert",
+    "price": 10.0,
+    "core": [
+      "غزل البنات",
+      "قشطة"
+    ],
+    "removable": [
+      "عسل"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "low",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [
+        "dairy"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A light, fluffy dessert with creamy richness and a gentle honeyed sweetness."
+  },
+  {
+    "id": "dessert__em-ali",
+    "name": "Em Ali",
+    "category": "Dessert",
+    "price": 12.0,
+    "core": [
+      "عجينة مورقة",
+      "حليب",
+      "مكسرات",
+      "زبيب",
+      "سكر"
+    ],
+    "removable": [
+      "قشطة"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [
+        "nuts"
+      ],
+      "allergens_removable": [
+        "dairy"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "vegan_adaptable",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A warm, comforting pastry pudding with a creamy texture and a lovely nutty crunch."
+  },
+  {
+    "id": "dessert__kunafa",
+    "name": "Kunafa",
+    "category": "Dessert",
+    "price": 11.0,
+    "core": [
+      "كنافة",
+      "جبنة",
+      "قطر"
+    ],
+    "removable": [
+      "فستق حلبي"
+    ],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [
+        "dairy"
+      ],
+      "allergens_removable": [
+        "nuts"
+      ],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A golden, crisp kunafa with a warm, stretchy center and a sweet syrupy finish."
+  },
+  {
+    "id": "dessert__chocolate-mou",
+    "name": "Chocolate Mou",
+    "category": "Dessert",
+    "price": 9.0,
+    "core": [
+      "شوكولا",
+      "كريما",
+      "بيض"
+    ],
+    "removable": [],
+    "ingredient_source": "ai_estimated",
+    "ingredient_confidence": "medium",
+    "enrichment": {
+      "allergen_data_status": "ai_estimated_unconfirmed",
+      "ingredient_source": "ai_estimated",
+      "allergens_locked": [
+        "dairy",
+        "egg"
+      ],
+      "allergens_removable": [],
+      "protein_type": [
+        "vegetarian"
+      ],
+      "cooking_method": "prepared_dessert",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "indulgent",
+      "dietary_tags": [
+        "vegetarian",
+        "gluten_free_possible"
+      ],
+      "occasion_tags": [
+        "closer"
+      ]
+    },
+    "description": "A silky, airy chocolate dessert that melts smoothly on the palate."
+  },
+  {
+    "id": "drinks__sohat-glass-water-l",
+    "name": "Sohat Glass Water L",
+    "category": "Drinks",
+    "subcategory": "Cold Drinks",
+    "price": 4.5,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A large bottle of refreshing Sohat still water, served chilled."
+  },
+  {
+    "id": "drinks__sohat-glass-water-s",
+    "name": "Sohat Glass Water S",
+    "category": "Drinks",
+    "subcategory": "Cold Drinks",
+    "price": 3.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A small bottle of refreshing Sohat still water, served chilled."
+  },
+  {
+    "id": "drinks__pepsi",
+    "name": "Pepsi",
+    "category": "Drinks",
+    "subcategory": "Cold Drinks",
+    "price": 3.5,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A classic, ice-cold Pepsi with a crisp, refreshing fizz."
+  },
+  {
+    "id": "drinks__perrier",
+    "name": "Perrier",
+    "category": "Drinks",
+    "subcategory": "Cold Drinks",
+    "price": 4.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A chilled bottle of Perrier with lively bubbles and a clean, refreshing finish."
+  },
+  {
+    "id": "drinks__laban-ayran",
+    "name": "Laban Ayran",
+    "category": "Drinks",
+    "subcategory": "Cold Drinks",
+    "price": 3.5,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A cool, smooth yogurt drink with a lightly salty and wonderfully refreshing taste."
+  },
+  {
+    "id": "drinks__ayran-baladi",
+    "name": "Ayran Baladi",
+    "category": "Drinks",
+    "subcategory": "Cold Drinks",
+    "price": 3.5,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A traditional chilled ayran with a creamy texture and a pleasantly tangy finish."
+  },
+  {
+    "id": "drinks__via-sparkling-water-s",
+    "name": "VIA Sparkling Water S",
+    "category": "Drinks",
+    "subcategory": "Cold Drinks",
+    "price": 3.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A small bottle of crisp sparkling water with refreshing bubbles."
+  },
+  {
+    "id": "drinks__red-bull",
+    "name": "Red Bull",
+    "category": "Drinks",
+    "subcategory": "Cold Drinks",
+    "price": 4.5,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A chilled Red Bull with a bright, energizing taste and refreshing fizz."
+  },
+  {
+    "id": "drinks__yogurt",
+    "name": "Yogurt.",
+    "category": "Drinks",
+    "subcategory": "Cold Drinks",
+    "price": 3.5,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A cool, creamy yogurt drink with a pleasantly tangy, refreshing taste."
+  },
+  {
+    "id": "drinks__espresso",
+    "name": "Espresso",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 3.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A small, rich shot of coffee with a deep flavor and smooth, lingering finish."
+  },
+  {
+    "id": "drinks__turkish-coffee",
+    "name": "Turkish Coffee",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 4.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A bold, aromatic coffee with a rich body and a traditional, unfiltered finish."
+  },
+  {
+    "id": "drinks__double-espresso",
+    "name": "Double Espresso",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 4.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "Two rich espresso shots delivering a deep, intense coffee flavor."
+  },
+  {
+    "id": "drinks__espresso-de-cafea",
+    "name": "Espresso de Cafea",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 3.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A strong, aromatic espresso with a smooth body and satisfying finish."
+  },
+  {
+    "id": "drinks__tea",
+    "name": "Tea",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 3.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A comforting cup of freshly brewed tea with a warm, soothing character."
+  },
+  {
+    "id": "drinks__zhourat-selection",
+    "name": "Zhourat Selection",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 3.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A fragrant herbal infusion with a gentle, soothing flavor and relaxing warmth."
+  },
+  {
+    "id": "drinks__yansoun",
+    "name": "Yansoun",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 3.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A warm, lightly sweet herbal drink with a delicate anise flavor."
+  },
+  {
+    "id": "drinks__hot-chocolate",
+    "name": "Hot Chocolate",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 5.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A warm, velvety chocolate drink that is smooth, rich, and comforting."
+  },
+  {
+    "id": "drinks__nescafe",
+    "name": "Nescafe",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 5.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A smooth, satisfying cup of coffee with a familiar roasted flavor."
+  },
+  {
+    "id": "drinks__cappuccino",
+    "name": "Cappuccino",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 5.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A balanced coffee topped with airy foam, making each sip rich and silky."
+  },
+  {
+    "id": "drinks__turkish-coffee-rakweh",
+    "name": "Turkish Coffee Rakweh",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 6.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A traditionally prepared Turkish coffee that is bold, aromatic, and richly textured."
+  },
+  {
+    "id": "drinks__mocha",
+    "name": "Mocha",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 5.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A smooth, indulgent coffee with a rich chocolate flavor and a creamy finish."
+  },
+  {
+    "id": "drinks__coffee-late",
+    "name": "Coffee Late'",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 5.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A mellow, creamy coffee with a smooth texture and gentle roasted flavor."
+  },
+  {
+    "id": "drinks__nescafe-with-milk",
+    "name": "Nescafe with Milk",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 5.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A smooth, mellow coffee softened with a creamy finish."
+  },
+  {
+    "id": "drinks__ajami-tea",
+    "name": "Ajami Tea",
+    "category": "Drinks",
+    "subcategory": "Hot Drinks",
+    "price": 6.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A fragrant traditional tea with a warm, comforting flavor."
+  },
+  {
+    "id": "drinks__mango",
+    "name": "Mango",
+    "category": "Drinks",
+    "subcategory": "Fresh Juice",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A lush, tropical drink with sweet mango flavor and a smooth, refreshing finish."
+  },
+  {
+    "id": "drinks__strawberry-juice",
+    "name": "Strawberry Juice",
+    "category": "Drinks",
+    "subcategory": "Fresh Juice",
+    "price": 6.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A bright, fruity drink with sweet strawberry flavor and a refreshing finish."
+  },
+  {
+    "id": "drinks__carrot-juice",
+    "name": "Carrot Juice",
+    "category": "Drinks",
+    "subcategory": "Fresh Juice",
+    "price": 6.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A naturally sweet, refreshing juice with a smooth and earthy flavor."
+  },
+  {
+    "id": "drinks__apple-juice",
+    "name": "Apple Juice",
+    "category": "Drinks",
+    "subcategory": "Fresh Juice",
+    "price": 6.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A crisp, naturally sweet juice with a bright, refreshing taste."
+  },
+  {
+    "id": "drinks__orange-juice",
+    "name": "Orange Juice",
+    "category": "Drinks",
+    "subcategory": "Fresh Juice",
+    "price": 6.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "Fresh, bright, and naturally sweet with a refreshing citrus finish."
+  },
+  {
+    "id": "drinks__cantaloupe-juice",
+    "name": "Cantaloupe Juice",
+    "category": "Drinks",
+    "subcategory": "Fresh Juice",
+    "price": 6.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "Smooth and mellow with delicate melon sweetness and a cool, refreshing finish."
+  },
+  {
+    "id": "drinks__pomegranate-juice",
+    "name": "Pomegranate Juice",
+    "category": "Drinks",
+    "subcategory": "Fresh Juice",
+    "price": 12.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A vibrant, pleasantly tart juice with rich fruity flavor and a refreshing finish."
+  },
+  {
+    "id": "drinks__lemonade",
+    "name": "Lemonade",
+    "category": "Drinks",
+    "subcategory": "Fresh Juice",
+    "price": 6.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "Classic lemonade that's bright, tangy, and wonderfully refreshing."
+  },
+  {
+    "id": "drinks__minted-lemonade",
+    "name": "Minted Lemonade",
+    "category": "Drinks",
+    "subcategory": "Fresh Juice",
+    "price": 6.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "Refreshing lemonade lifted with a cool, aromatic mint finish."
+  },
+  {
+    "id": "drinks__kashta-with-honey-plate",
+    "name": "Kashta with Honey Plate",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 17.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A creamy, delicate dessert served with a lovely touch of honey for gentle sweetness."
+  },
+  {
+    "id": "drinks__kashta-with-fruit-plate",
+    "name": "Kashta with Fruit Plate",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 18.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "Creamy and smooth, paired with fruit for a fresh and lightly sweet finish."
+  },
+  {
+    "id": "drinks__ice-cream-with-fruit-plate",
+    "name": "Ice Cream with Fruit Plate",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 18.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A cool, creamy treat served with fresh fruit for a refreshing contrast."
+  },
+  {
+    "id": "drinks__blended-cocktail",
+    "name": "Blended Cocktail",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A smooth, chilled blend with bright fruit flavor and an easy, refreshing finish."
+  },
+  {
+    "id": "drinks__avoca-cocktail",
+    "name": "Avoca Cocktail",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 10.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A rich, creamy avocado drink that's cool, smooth, and pleasantly sweet."
+  },
+  {
+    "id": "drinks__hazelnut-avocado",
+    "name": "Hazelnut Avocado",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 12.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A silky avocado blend with warm hazelnut flavor and a smooth, indulgent finish."
+  },
+  {
+    "id": "drinks__nutella-avocado",
+    "name": "Nutella Avocado",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 12.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A thick, creamy avocado blend with deep chocolate-hazelnut richness."
+  },
+  {
+    "id": "drinks__mango-pina-colada",
+    "name": "Mango Pina Colada",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 7.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A tropical, creamy blend with lush mango flavor and a cool, smooth finish."
+  },
+  {
+    "id": "drinks__ice-coffee",
+    "name": "Ice Coffee",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 6.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "Chilled coffee that's smooth, refreshing, and gently rich with a satisfying coffee finish."
+  },
+  {
+    "id": "drinks__africano",
+    "name": "Africano",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A bold, refreshing specialty drink with layered flavor and a smooth finish."
+  },
+  {
+    "id": "drinks__extra-fruit-plate",
+    "name": "Extra Fruit Plate",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 25.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage",
+        "fine_dining_feature"
+      ]
+    },
+    "description": "A generous selection of fresh, juicy fruit that's colorful, light, and refreshing."
+  },
+  {
+    "id": "drinks__la-passion",
+    "name": "LA Passion",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A bright, tropical drink with lively passion-fruit flavor and a refreshing tang."
+  },
+  {
+    "id": "drinks__coco-mango",
+    "name": "COCO MANGO",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A creamy tropical blend pairing lush mango flavor with a smooth coconut finish."
+  },
+  {
+    "id": "drinks__claro-cielo",
+    "name": "CLARO CIELO",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A cool, refreshing specialty drink with bright flavor and a smooth, easy finish."
+  },
+  {
+    "id": "drinks__ocean",
+    "name": "OCEAN",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A vibrant, chilled specialty drink that's refreshing, fruity, and wonderfully smooth."
+  },
+  {
+    "id": "drinks__caramel-frappuccino",
+    "name": "Caramel Frappuccino",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A smooth, icy coffee drink with rich caramel flavor and a sweet, creamy finish."
+  },
+  {
+    "id": "drinks__salted-caramel-frappuccino",
+    "name": "Salted Caramel Frappuccino",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A cool, creamy coffee blend with buttery caramel flavor and a gentle salty-sweet finish."
+  },
+  {
+    "id": "drinks__mocha-frappuccino",
+    "name": "Mocha Frappuccino",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A chilled, creamy coffee drink with deep chocolate flavor and a smooth, refreshing finish."
+  },
+  {
+    "id": "drinks__cookies-shake",
+    "name": "Cookies Shake",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A thick, creamy shake with nostalgic cookie flavor and a satisfying crunchy texture."
+  },
+  {
+    "id": "drinks__chocolate-shake",
+    "name": "Chocolate Shake",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A rich, velvety shake with deep chocolate flavor that is smooth and indulgent."
+  },
+  {
+    "id": "drinks__vanilla-shake",
+    "name": "Vanilla Shake",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A cool, creamy shake with mellow vanilla flavor and a wonderfully smooth finish."
+  },
+  {
+    "id": "drinks__strawberry-shake",
+    "name": "Strawberry Shake",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A thick, creamy shake with bright strawberry flavor and a sweet, fruity finish."
+  },
+  {
+    "id": "drinks__snickers-shake",
+    "name": "Snickers Shake",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A rich, creamy shake with indulgent chocolate-caramel flavor and a delicious nutty crunch."
+  },
+  {
+    "id": "drinks__oreo-shake",
+    "name": "Oreo Shake",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A thick, creamy shake packed with chocolate cookie flavor and a fun, crunchy bite."
+  },
+  {
+    "id": "drinks__lotus-shake",
+    "name": "Lotus Shake",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A smooth, creamy shake with warm caramelized biscuit flavor and a sweet, comforting finish."
+  },
+  {
+    "id": "drinks__the-green-shake",
+    "name": "The Green Shake",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A cool, creamy shake with fresh green flavor and a light, refreshing taste."
+  },
+  {
+    "id": "drinks__banana-milk-shake",
+    "name": "Banana Milk Shake",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A creamy, comforting shake with ripe banana flavor and a smooth, mellow finish."
+  },
+  {
+    "id": "drinks__mango-vanilla-shake",
+    "name": "Mango Vanilla Shake",
+    "category": "Drinks",
+    "subcategory": "Shakes",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A creamy, refreshing shake that balances bright mango with soft vanilla sweetness."
+  },
+  {
+    "id": "drinks__cozzy-mojito",
+    "name": "Cozzy Mojito.",
+    "category": "Drinks",
+    "subcategory": "Mojito",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A cool, lively mojito with a bright citrus taste and a crisp, refreshing finish."
+  },
+  {
+    "id": "drinks__kiwi-mojito",
+    "name": "Kiwi Mojito.",
+    "category": "Drinks",
+    "subcategory": "Mojito",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A sparkling, refreshing mojito with juicy kiwi flavor and a bright citrusy lift."
+  },
+  {
+    "id": "drinks__lime-mojito",
+    "name": "Lime Mojito.",
+    "category": "Drinks",
+    "subcategory": "Mojito",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A crisp, bubbly mojito with zesty lime flavor and a clean, refreshing finish."
+  },
+  {
+    "id": "drinks__strawberry-mojito",
+    "name": "Strawberry Mojito.",
+    "category": "Drinks",
+    "subcategory": "Mojito",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A refreshing, bubbly mojito with sweet strawberry flavor and a bright citrus finish."
+  },
+  {
+    "id": "drinks__jamaican-sunrise",
+    "name": "Jamaican Sunrise.",
+    "category": "Drinks",
+    "subcategory": "Mojito",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A bright, refreshing tropical drink with sunny fruit flavor and a smooth, colorful finish."
+  },
+  {
+    "id": "drinks__energy-lemonade",
+    "name": "Energy Lemonade",
+    "category": "Drinks",
+    "subcategory": "Mojito",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A zesty, refreshing lemonade with bright citrus flavor and an energizing lift."
+  },
+  {
+    "id": "drinks__sparkling-ginger-lemonade",
+    "name": "Sparkling Ginger Lemonade.",
+    "category": "Drinks",
+    "subcategory": "Mojito",
+    "price": 9.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "prepared_beverage",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "balanced",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "beverage"
+      ]
+    },
+    "description": "A crisp, bubbly lemonade with lively citrus flavor and a warm ginger kick."
+  },
+  {
+    "id": "tobacco__maasal-apple",
+    "name": "Maasal Apple",
+    "category": "Tobacco",
+    "price": 12.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "n/a",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "after_dinner"
+      ]
+    },
+    "description": "A smooth, fruity shisha with a crisp apple flavor and a gently sweet finish."
+  },
+  {
+    "id": "tobacco__maasal-grape",
+    "name": "Maasal Grape",
+    "category": "Tobacco",
+    "price": 12.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "n/a",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "after_dinner"
+      ]
+    },
+    "description": "A mellow, juicy shisha with rich grape flavor and a pleasantly sweet finish."
+  },
+  {
+    "id": "tobacco__maasal-grape-and-mint",
+    "name": "Maasal Grape and Mint",
+    "category": "Tobacco",
+    "price": 12.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "n/a",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "after_dinner"
+      ]
+    },
+    "description": "A refreshing shisha that blends juicy grape with a cool burst of mint."
+  },
+  {
+    "id": "tobacco__maasal-lemon-and-mint",
+    "name": "Maasal Lemon and Mint",
+    "category": "Tobacco",
+    "price": 12.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "n/a",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "after_dinner"
+      ]
+    },
+    "description": "A bright, refreshing shisha with zesty lemon and a clean minty finish."
+  },
+  {
+    "id": "tobacco__tobacco-ajami",
+    "name": "Tobacco Ajami",
+    "category": "Tobacco",
+    "price": 14.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "n/a",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "after_dinner"
+      ]
+    },
+    "description": "A traditional, full-bodied shisha with a deep, earthy tobacco character."
+  },
+  {
+    "id": "tobacco__bubble-and-mint",
+    "name": "Bubble and mint",
+    "category": "Tobacco",
+    "price": 12.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "n/a",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "after_dinner"
+      ]
+    },
+    "description": "A fun, sweet shisha with a playful bubblegum flavor balanced by cool mint."
+  },
+  {
+    "id": "tobacco__tanbak-service",
+    "name": "خدمة تنبك.",
+    "category": "Tobacco",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "n/a",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "after_dinner"
+      ]
+    },
+    "description": "A traditional tanbak shisha service with a rich, earthy draw and smooth, lingering smoke."
+  },
+  {
+    "id": "tobacco__maasal-service",
+    "name": "خدمة معسل.",
+    "category": "Tobacco",
+    "price": 7.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "n/a",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "after_dinner"
+      ]
+    },
+    "description": "A classic maasal shisha service with a smooth draw and fragrant, flavorful smoke."
+  },
+  {
+    "id": "tobacco__extra-tanbak-head",
+    "name": "Extra Tanbak Head",
+    "category": "Tobacco",
+    "price": 8.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "n/a",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "after_dinner"
+      ]
+    },
+    "description": "An extra tanbak head with deep, earthy flavor for a longer, fuller session."
+  },
+  {
+    "id": "tobacco__extra-maasal-head",
+    "name": "Extra Maasal Head",
+    "category": "Tobacco",
+    "price": 7.0,
+    "core": [],
+    "removable": [],
+    "ingredient_source": "menu_provided",
+    "ingredient_confidence": "high",
+    "enrichment": {
+      "allergen_data_status": "unknown_no_ingredient_data",
+      "ingredient_source": "menu_provided",
+      "allergens_locked": [],
+      "allergens_removable": [],
+      "protein_type": [
+        "not_applicable"
+      ],
+      "cooking_method": "mixed",
+      "spice_level": 0,
+      "can_be_made_spicy": false,
+      "health_profile": "n/a",
+      "dietary_tags": [],
+      "occasion_tags": [
+        "after_dinner"
+      ]
+    },
+    "description": "An extra maasal head with smooth, fragrant flavor for an extended shisha session."
+  }
+]
