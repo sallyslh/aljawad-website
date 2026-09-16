@@ -74,7 +74,14 @@ async def log_unhandled_exceptions(request: Request, exc: Exception):
 # it happened twice already during development.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://localhost:5174"],
+    allow_origins=[
+        "http://localhost:5173",
+        "http://localhost:5174",
+        # The deployed frontend (S3 static website hosting) — a different
+        # origin from the backend's own EC2 address, so it needs to be
+        # explicitly allowed the same way localhost is.
+        "http://aljawad-restaurant-app.s3-website.eu-central-1.amazonaws.com",
+    ],
     allow_origin_regex=r"http://192\.168\.\d{1,3}\.\d{1,3}:517[34]",
     allow_methods=["*"],
     allow_headers=["*"],

@@ -101,8 +101,19 @@ function staffHeaders() {
 // from the current page's own address (same-origin, proxied by Vite — see
 // API_URL above) rather than API_URL, since that's now empty by default.
 export function getWebSocketUrl() {
+  const token = encodeURIComponent(getAuthToken() || "");
+  if (API_URL) {
+    // Separate-domain deployment (frontend on S3, backend elsewhere) —
+    // derive ws(s):// from the backend's own URL, not the page's, since
+    // there's no dev-server proxy making them look like the same origin.
+    const wsUrl = new URL(API_URL);
+    wsUrl.protocol = wsUrl.protocol === "https:" ? "wss:" : "ws:";
+    wsUrl.pathname = "/ws";
+    wsUrl.search = `token=${token}`;
+    return wsUrl.toString();
+  }
   const wsProtocol = window.location.protocol === "https:" ? "wss" : "ws";
-  return `${wsProtocol}://${window.location.host}/ws?token=${encodeURIComponent(getAuthToken() || "")}`;
+  return `${wsProtocol}://${window.location.host}/ws?token=${token}`;
 }
 
 // Thrown when the stored session gets rejected (expired, or never set) —
