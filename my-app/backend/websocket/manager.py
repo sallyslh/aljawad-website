@@ -9,13 +9,20 @@ CHANNEL = "aljawad:events"
 
 
 class ConnectionManager:
-    """active_connections holds this process's own open socket handles —
-    that part stays local, since Redis pub/sub can only reach a process, not
-    a specific TCP connection sitting on another instance. broadcast()
-    publishes to Redis instead of pushing to those sockets directly, and
-    every instance's _listen() loop (including the publisher's own) forwards
-    each message to its local connections. That's what makes an order placed
-    against one instance show up live on a staff device attached to another."""
+    """active_connections holds this process's own open socket handles.
+
+    With REDIS_URL set: broadcast() publishes to Redis instead of pushing to
+    those sockets directly, and every instance's _listen() loop (including
+    the publisher's own) forwards each message to its local connections —
+    that's what makes an order placed against one instance show up live on a
+    staff device attached to another. Needed once more than one backend
+    process is running.
+
+    Without REDIS_URL (the common case for a single-instance-per-branch
+    deployment — see the branch-architecture discussion): there's only ever
+    one process, so broadcast() just pushes to active_connections directly,
+    same as before Redis was introduced. No coordination layer needed when
+    there's nothing else to coordinate with."""
 
     def __init__(self):
         self.active_connections: list[WebSocket] = []
@@ -25,9 +32,7 @@ class ConnectionManager:
     async def start(self):
         redis_url = os.getenv("REDIS_URL")
         if not redis_url:
-            raise RuntimeError(
-                "REDIS_URL is not set — real-time updates need it to fan out across more than one backend instance."
-            )
+            return
         self._redis = redis.from_url(redis_url)
         await self._redis.ping()
         self._listener_task = asyncio.create_task(self._listen())
@@ -55,12 +60,17 @@ class ConnectionManager:
             self.active_connections.remove(websocket)
 
     async def broadcast(self, message: dict):
-        await self._redis.publish(CHANNEL, json.dumps(message))
+        if self._redis is None:
+            await self._send_local(message)
+        else:
+            await self._redis.publish(CHANNEL, json.dumps(message))
 
     async def ping(self):
         """Used by /health — lets the load balancer detect a broken Redis
-        connection instead of just an alive-but-useless process."""
-        await self._redis.ping()
+        connection instead of just an alive-but-useless process. A no-op
+        when Redis isn't in use at all."""
+        if self._redis is not None:
+            await self._redis.ping()
 
     async def _send_local(self, message: dict):
         dead = []

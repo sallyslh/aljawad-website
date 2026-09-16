@@ -15,12 +15,12 @@ export default defineConfig({
     // ngrok's free tier (one tunnel at a time) and simpler than juggling
     // two separate origins either way.
     proxy: {
-      '/auth': 'http://localhost:8000',
-      '/orders': 'http://localhost:8000',
-      '/requests': 'http://localhost:8000',
-      '/bot': 'http://localhost:8000',
-      '/health': 'http://localhost:8000',
-      '/ws': { target: 'ws://localhost:8000', ws: true },
+      '/auth': 'http://localhost:8020',
+      '/orders': 'http://localhost:8020',
+      '/requests': 'http://localhost:8020',
+      '/bot': 'http://localhost:8020',
+      '/health': 'http://localhost:8020',
+      '/ws': { target: 'ws://localhost:8020', ws: true },
     },
   },
   build: {
