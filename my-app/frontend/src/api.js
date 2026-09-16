@@ -7,6 +7,23 @@
 // VITE_API_URL to override this only for a real separate-domain deployment.
 export const API_URL = import.meta.env.VITE_API_URL || "";
 
+// crypto.randomUUID() only exists in a "secure context" (HTTPS, or
+// localhost) — a plain http:// deployment (like S3 static hosting with no
+// CloudFront/HTTPS in front of it) doesn't get it, and calling it throws
+// instead of returning undefined, which crashes the whole app before it can
+// even render. These IDs are never security-sensitive (just need to be
+// unique, not unguessable), so a plain fallback is safe here.
+export function generateUUID() {
+  if (typeof crypto !== "undefined" && crypto.randomUUID) {
+    return crypto.randomUUID();
+  }
+  return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (c) => {
+    const r = (Math.random() * 16) | 0;
+    const v = c === "x" ? r : (r & 0x3) | 0x8;
+    return v.toString(16);
+  });
+}
+
 const TABLE_STORAGE_KEY = "aj-table-label";
 
 // Reads ?table=12 from the URL (what a QR code links to). Falls back to
@@ -203,7 +220,7 @@ const SESSION_ID_KEY = "aj-session-id";
 function getSessionId() {
   let id = localStorage.getItem(SESSION_ID_KEY);
   if (!id) {
-    id = crypto.randomUUID();
+    id = generateUUID();
     localStorage.setItem(SESSION_ID_KEY, id);
   }
   return id;

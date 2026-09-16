@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from "react";
 import MenuPage from "./components/MenuPage";
-import { placeOrder, readTableLabelFromUrl, saveTableLabel, addPlacedOrderId } from "./api";
+import { placeOrder, readTableLabelFromUrl, saveTableLabel, addPlacedOrderId, generateUUID } from "./api";
 import MyOrdersPage from "./components/MyOrdersPage";
 import DishDetailPage from "./components/DishDetailPage";
 import CartPage from "./components/CartPage";
@@ -60,7 +60,7 @@ export default function App() {
   // retries of the same cart — lets placeOrder survive a dropped response
   // (customer taps "place order" again) without creating a duplicate order.
   // eslint-disable-next-line react-hooks/exhaustive-deps -- recompute is the point; the value itself doesn't read cart
-  const orderIdempotencyKey = useMemo(() => crypto.randomUUID(), [cart]);
+  const orderIdempotencyKey = useMemo(() => generateUUID(), [cart]);
   const [helpOpen, setHelpOpen] = useState(false);
   const [aiWaiterOpen, setAiWaiterOpen] = useState(false);
   const [orderPlaced, setOrderPlaced] = useState(false);
