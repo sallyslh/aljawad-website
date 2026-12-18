@@ -7,7 +7,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
-    <title>my-app</title>
+    <meta name="theme-color" content="#033246" />
+    <!-- Dark brand colour from the very first frame, so the page never flashes white
+         while the app loads or when the splash fades out. -->
+    <style>html, body { background: #033246; }</style>
+    <!-- Start fetching the hero still right away, before the app's code has loaded. -->
+    <link rel="preload" as="image" href="/media/hero-poster.jpg" fetchpriority="high" />
+    <title>Al Jawad</title>
   </head>
   <body>
     <div id="root"></div>

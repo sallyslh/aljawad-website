@@ -1,5 +1,6 @@
 import { useMemo, useRef, useState } from "react";
 import MenuPage from "./components/MenuPage";
+import useHistoryLayers from "./useHistoryLayers";
 import { placeOrder, readTableLabelFromUrl, saveTableLabel, addPlacedOrderId, generateUUID } from "./api";
 import MyOrdersPage from "./components/MyOrdersPage";
 import DishDetailPage from "./components/DishDetailPage";
@@ -102,6 +103,15 @@ export default function App() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [menuScrollY, setMenuScrollY] = useState(0);
 
+  // Phone "back" (swipe from the left edge, Android back, browser back)
+  // closes whatever is on top: a panel first, then a dish/cart/orders page.
+  const layerDepth = (view !== "menu" ? 1 : 0) + (helpOpen || aiWaiterOpen ? 1 : 0);
+  useHistoryLayers(layerDepth, () => {
+    if (aiWaiterOpen) setAiWaiterOpen(false);
+    else if (helpOpen) setHelpOpen(false);
+    else if (view !== "menu") setView("menu");
+  });
+
   const handleOpenDish = (dishId) => {
     setMenuScrollY(window.scrollY);
     setActiveDishId(dishId);
@@ -154,19 +164,16 @@ export default function App() {
     }
   };
 
-  if (showSplash) {
-    return (
-      <>
-        <MotionStyles />
-        <SplashScreen onDone={() => setShowSplash(false)} />
-      </>
-    );
-  }
+  // The splash sits on top of the real page instead of replacing it, so the
+  // homepage (and its hero film) loads and starts playing underneath during
+  // the logo animation, and nothing white shows when the splash fades out.
+  const splash = showSplash ? <SplashScreen onDone={() => setShowSplash(false)} /> : null;
 
   if (!orderType) {
     return (
       <>
         <MotionStyles />
+        {splash}
         <OrderTypeGate initialOrderType={tableLabel ? "dine_in" : null} onSubmit={setOrderType} />
       </>
     );
@@ -226,6 +233,7 @@ export default function App() {
   return (
     <>
       <MotionStyles />
+      {splash}
 
       {view === "menu" && (
         <div className="aj-view" key="menu">
