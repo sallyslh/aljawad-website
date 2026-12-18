@@ -7,6 +7,7 @@ import CartPage from "./components/CartPage";
 import AssistancePanel from "./components/AssistancePanel";
 import AIWaiterPanel from "./components/AIWaiterPanel";
 import SplashScreen from "./components/SplashScreen";
+import HomePage from "./components/HomePage";
 import OrderTypeGate from "./components/OrderTypeGate";
 import { colors, fonts } from "./theme";
 
@@ -23,6 +24,11 @@ const MotionStyles = () => (
     @keyframes aj-bounce-dot { 0%, 80%, 100% { transform: translateY(0); opacity: 0.4; } 40% { transform: translateY(-4px); opacity: 1; } }
     @keyframes aj-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
 
+    .aj-reveal { opacity: 0; transform: translateY(28px); transition: opacity .85s cubic-bezier(0.16,1,0.3,1), transform .85s cubic-bezier(0.16,1,0.3,1); transition-delay: var(--d, 0ms); }
+    .aj-reveal.in { opacity: 1; transform: none; }
+    .aj-underline { position: relative; display: inline-block; padding-bottom: 8px; }
+    .aj-underline::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: #E9B16B; transform: scaleX(0); transform-origin: left; transition: transform 1s .25s cubic-bezier(0.16,1,0.3,1); }
+    .aj-reveal.in .aj-underline::after, .aj-underline.in::after { transform: scaleX(1); }
     .aj-view { animation: aj-fade-in 0.35s ease both; }
     .aj-card { transition: transform 0.3s cubic-bezier(0.16,1,0.3,1), box-shadow 0.3s ease, border-color 0.3s ease; }
     .aj-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(27,46,44,0.08); border-color: #B08D57; }
@@ -44,6 +50,7 @@ const MotionStyles = () => (
     .aj-float { animation: aj-float 3.4s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {
       .aj-view, .aj-card, .aj-photo, .aj-pill, .aj-chip, .aj-btn, .aj-cartbar, .aj-backdrop, .aj-sheet, .aj-confirm,
+      .aj-reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
       .aj-fab-pulse, .aj-ring-bell, .aj-typing-dot, .aj-float, .aj-drawer {
         animation: none !important; transition: none !important;
       }
@@ -79,7 +86,7 @@ export default function App() {
   // menu is shown at all. null means "not chosen yet". The actual details
   // (table number / name / phone / address) are asked for later, at
   // checkout, not here — see CartPage.
-  const [orderType, setOrderType] = useState(null); // null | "dine_in" | "pickup" | "delivery"
+  const [orderType, setOrderType] = useState("dine_in"); // "dine_in" for now; pickup/delivery come later
   const [customerName, setCustomerName] = useState("");
   const [customerPhone, setCustomerPhone] = useState("");
   const [deliveryAddress, setDeliveryAddress] = useState("");
@@ -222,6 +229,7 @@ export default function App() {
 
       {view === "menu" && (
         <div className="aj-view" key="menu">
+          <HomePage />
           <MenuPage
             cart={cart}
             tableLabel={tableLabel}

@@ -1,7 +1,7 @@
 import { colors, fonts } from "../theme";
 import logoMark from "../assets/logo-mark.png";
 
-export default function Logo({ size = 26 }) {
+export default function Logo({ size = 26, textColor = colors.ink }) {
   return (
     <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
       <img
@@ -19,7 +19,7 @@ export default function Logo({ size = 26 }) {
         style={{
           fontFamily: fonts.display,
           fontSize: size * 0.58,
-          color: colors.ink,
+          color: textColor,
           fontWeight: 500,
         }}
       >
