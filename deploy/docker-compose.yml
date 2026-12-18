@@ -33,6 +33,16 @@ services:
       dockerfile: Dockerfile.deploy
     restart: unless-stopped
     depends_on: [api]
-    ports: ["80:80"]
+  # Front door: serves https://SITE_HOST with a free Let's Encrypt certificate
+  # (renewed automatically) and passes everything to the website container.
+  # With SITE_HOST unset it serves plain http on port 80 only.
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on: [web]
+    ports: ["80:80", "443:443"]
+    command: caddy reverse-proxy --from ${SITE_HOST:-:80} --to web:80
+    volumes: [caddy_data:/data]
 volumes:
   pgdata:
+  caddy_data:
