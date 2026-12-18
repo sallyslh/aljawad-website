@@ -54,6 +54,24 @@
     "price": 5
   },
   {
+    "slug": "cold-appetizers__kibbeh-nayyi",
+    "name": "Kibbeh Nayyi",
+    "category": "Cold Appetizers",
+    "price": 14
+  },
+  {
+    "slug": "cold-appetizers__malseh",
+    "name": "Malseh",
+    "category": "Cold Appetizers",
+    "price": 14
+  },
+  {
+    "slug": "cold-appetizers__selection-of-raw-meat",
+    "name": "Selection of Raw Meat",
+    "category": "Cold Appetizers",
+    "price": 22
+  },
+  {
     "slug": "hot-appetizers__hummus-meat",
     "name": "Hummus Meat",
     "category": "Hot Appetizers",
@@ -100,6 +118,12 @@
     "name": "Beef Shawarma Plate",
     "category": "Hot Appetizers",
     "price": 13
+  },
+  {
+    "slug": "hot-appetizers__lentil-soup",
+    "name": "Lentil Soup",
+    "category": "Hot Appetizers",
+    "price": 7
   },
   {
     "slug": "hot-appetizers__kebbeh-b-laban",
