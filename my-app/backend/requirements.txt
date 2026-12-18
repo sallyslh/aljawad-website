@@ -2,6 +2,8 @@ fastapi
 uvicorn[standard]
 sqlalchemy
 psycopg2-binary
+# SQLAlchemy 2.1+ uses psycopg (v3) for postgresql:// URLs by default
+psycopg[binary]
 python-dotenv
 pydantic
 openai
