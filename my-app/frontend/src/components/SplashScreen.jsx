@@ -58,12 +58,12 @@ export default function SplashScreen({ onDone }) {
       <p
         className="aj-splash-word"
         style={{
-          fontFamily: fonts.heading,
-          fontSize: 24,
-          fontWeight: 700,
-          letterSpacing: 5,
+          fontFamily: fonts.brand,
+          fontSize: 30,
+          fontWeight: 600,
+          letterSpacing: 7,
           color: colors.bg,
-          margin: "18px 0 4px",
+          margin: "18px 0 0",
           animationDelay: "1.75s",
         }}
       >
@@ -73,10 +73,13 @@ export default function SplashScreen({ onDone }) {
         className="aj-splash-word"
         dir="rtl"
         style={{
-          fontFamily: fonts.display,
-          fontSize: 22,
-          color: colors.bg,
-          margin: "0 0 10px",
+          fontFamily: fonts.arabic,
+          fontSize: 58,
+          fontWeight: 700,
+          lineHeight: 1.35,
+          color: colors.gold,
+          textShadow: "0 2px 18px rgba(233,177,107,.35)",
+          margin: "0 0 12px",
           animationDelay: "1.85s",
         }}
       >

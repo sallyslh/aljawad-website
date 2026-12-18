@@ -158,7 +158,7 @@ export default function HomePage() {
 
         <header style={{ position: "relative", display: "flex", alignItems: "center", justifyContent: "space-between", padding: "20px 24px", maxWidth: 1200, margin: "0 auto" }}>
           <div style={{ textShadow: "0 1px 12px rgba(0,0,0,.45)" }}>
-            <Logo size={34} textColor="#fff" />
+            <Logo size={34} textColor="#fff" variant="light" />
           </div>
           <button
             className="aj-navbtn"

@@ -22,4 +22,8 @@ export const fonts = {
   heading: "'Helvetica Neue', Arial, sans-serif",
   // Handwritten script — used only for the splash screen's tagline.
   script: "'Great Vibes', cursive",
+  // The "Al Jawad" name next to the logo and on the splash screen.
+  brand: "'Cormorant Garamond', Georgia, 'Times New Roman', serif",
+  // Decorative Arabic calligraphy (Ruqaa) for "الجواد" on the splash screen.
+  arabic: "'Aref Ruqaa', 'Amiri', serif",
 };
