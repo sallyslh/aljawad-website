@@ -186,17 +186,26 @@ export default function MenuPage({
           .aj-dish:hover { transform: translateY(-6px); box-shadow: 0 22px 40px rgba(3,50,70,.16); border-color: #E9B16B; }
           .aj-dish-go { flex-shrink: 0; width: 32px; height: 32px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; background: #EAF3F7; color: #033246; transition: background .3s ease, color .3s ease, transform .4s cubic-bezier(0.16,1,0.3,1); }
           .aj-dish:hover .aj-dish-go { background: #033246; color: #E9B16B; transform: rotate(45deg); }
-          .aj-chips { display: flex; gap: 8px; overflow-x: auto; padding: 10px 2px 2px; scrollbar-width: none; }
+          .aj-slim { position: sticky; top: 10px; z-index: 20; margin: 10px 0 26px; padding: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+            background: rgba(255,255,255,.84); backdrop-filter: blur(18px) saturate(150%); -webkit-backdrop-filter: blur(18px) saturate(150%);
+            border: 1px solid rgba(3,50,70,.1); border-radius: 24px; box-shadow: 0 12px 32px rgba(3,50,70,.13); }
+          .aj-slim-mark { width: 36px; height: 36px; border-radius: 11px; object-fit: cover; flex-shrink: 0; margin-left: 2px; }
+          .aj-slim-table { font-size: 12px; font-weight: 600; color: #033246; background: #E9B16B; padding: 4px 10px; border-radius: 999px; }
+          .aj-chips { order: 3; width: 100%; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 0 2px 2px; }
           .aj-chips::-webkit-scrollbar { display: none; }
-          .aj-chip2 { flex-shrink: 0; border-radius: 999px; padding: 8px 16px; font-size: 13px; font-weight: 600; cursor: pointer; border: 1px solid transparent; background: rgba(255,255,255,.09); color: rgba(255,255,255,.88); transition: background .25s ease, color .25s ease, transform .2s ease; }
-          .aj-chip2:hover { background: rgba(255,255,255,.2); }
-          .aj-chip2.on { background: #E9B16B; color: #033246; }
-          .aj-dock-input::placeholder { color: rgba(255,255,255,.55); }
-          .aj-dock-kbd { font-family: inherit; font-size: 12px; color: rgba(255,255,255,.6); border: 1px solid rgba(255,255,255,.25); border-radius: 6px; padding: 1px 7px; }
+          .aj-chip2 { flex-shrink: 0; border: none; border-radius: 999px; padding: 9px 18px; font-size: 13.5px; font-weight: 600; cursor: pointer; background: rgba(3,50,70,.06); color: #033246; transition: background .25s ease, color .25s ease; }
+          .aj-chip2:hover { background: rgba(3,50,70,.13); }
+          .aj-chip2.on { background: #033246; color: #fff; }
+          .aj-slim-search { order: 2; flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 16px; border-radius: 999px; color: #033246; background: rgba(3,50,70,.07); cursor: text; transition: background .25s ease, box-shadow .25s ease; }
+          .aj-slim-search:focus-within { background: #fff; box-shadow: 0 0 0 2px #E9B16B; }
+          .aj-dock-input { flex: 1; min-width: 0; border: none; outline: none; background: transparent; color: #033246; font-size: 15px; }
+          .aj-dock-input::placeholder { color: rgba(3,50,70,.5); }
+          .aj-slim-clear { display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; padding: 0; border: none; border-radius: 999px; background: rgba(3,50,70,.15); color: #033246; cursor: pointer; }
+          .aj-slim-cart { order: 2; display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px; border: none; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 600; color: #033246; background: rgba(3,50,70,.08); transition: background .3s ease, color .3s ease; }
+          .aj-slim-cart[data-full="1"] { background: #033246; color: #E9B16B; }
           .aj-dock-total { display: none; }
           @keyframes aj-pop { 0% { transform: scale(1); } 40% { transform: scale(1.35); } 100% { transform: scale(1); } }
           .aj-pop { display: inline-block; animation: aj-pop .45s cubic-bezier(0.16,1,0.3,1); }
-          @media (max-width: 559px) { .aj-dock-name, .aj-dock-kbd { display: none; } }
           @media (min-width: 720px) { .aj-dock-total { display: inline; } }
           .aj-banner-line { display: block; height: 2px; width: 56px; margin-top: 16px; background: #E9B16B; transform: scaleX(0); transform-origin: left; transition: transform 1s .35s cubic-bezier(0.16,1,0.3,1); }
           .aj-banner.in .aj-banner-line { transform: scaleX(1); }
@@ -204,92 +213,57 @@ export default function MenuPage({
           .aj-banner.in .aj-banner-arch { opacity: 1; transform: none; }
           @media (prefers-reduced-motion: reduce) { .aj-banner-line, .aj-banner-arch { transition: none; transform: none; opacity: 1; } }
         `}</style>
-        <div style={{ position: "sticky", top: 12, zIndex: 20, margin: "12px 0 30px" }}>
-          <div
-            style={{
-              background: "rgba(3,50,70,.88)",
-              backdropFilter: "blur(18px) saturate(140%)",
-              WebkitBackdropFilter: "blur(18px) saturate(140%)",
-              borderRadius: 26,
-              padding: 10,
-              boxShadow: "0 18px 40px rgba(3,50,70,.28)",
-              border: "1px solid rgba(233,177,107,.28)",
-            }}
-          >
-            <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-              <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "0 4px 0 4px", flexShrink: 0 }}>
-                <img src={logoMark} alt="Al Jawad" style={{ width: 34, height: 34, borderRadius: 10, objectFit: "cover", display: "block" }} />
-                <span className="aj-dock-name" style={{ color: "#fff", fontSize: 15, fontWeight: 500 }}>Al Jawad</span>
-                {tableLabel && (
-                  <span style={{ fontSize: 12, fontWeight: 600, color: colors.ink, background: colors.gold, padding: "4px 10px", borderRadius: 999 }}>
-                    Table {tableLabel}
-                  </span>
-                )}
-              </div>
+        <div className="aj-slim">
+          <img src={logoMark} alt="Al Jawad" className="aj-slim-mark" />
+          {tableLabel && <span className="aj-slim-table">Table {tableLabel}</span>}
 
-              <label
-                style={{
-                  display: "flex", alignItems: "center", gap: 10, flex: 1, minWidth: 0, height: 44,
-                  background: "rgba(255,255,255,.1)", borderRadius: 999, padding: "0 14px", cursor: "text",
-                  border: "1px solid rgba(255,255,255,.08)",
-                }}
-              >
-                <Search size={17} color="rgba(255,255,255,.7)" style={{ flexShrink: 0 }} />
-                <input
-                  ref={searchRef}
-                  className="aj-dock-input"
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Search dishes"
-                  aria-label="Search the menu"
-                  style={{ border: "none", outline: "none", fontSize: 15, flex: 1, minWidth: 0, background: "transparent", color: "#fff" }}
-                />
-                {query ? (
-                  <button onClick={() => setQuery("")} aria-label="Clear search" style={{ background: "rgba(255,255,255,.16)", border: "none", borderRadius: 999, width: 22, height: 22, display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", color: "#fff", padding: 0 }}>
-                    <X size={13} />
-                  </button>
-                ) : (
-                  <kbd className="aj-dock-kbd">/</kbd>
-                )}
-              </label>
-
+          <div className="aj-chips" role="tablist" aria-label="Menu categories">
+            {CATEGORY_LIST.map((cat) => (
               <button
-                className="aj-btn"
-                onClick={cartCount > 0 ? onOpenCart : onOpenMyOrders}
-                aria-label={cartCount > 0 ? "Open cart" : "View my orders"}
-                style={{
-                  display: "flex", alignItems: "center", gap: 8, height: 44, padding: "0 16px", border: "none", borderRadius: 999,
-                  cursor: "pointer", background: cartCount > 0 ? colors.gold : "rgba(255,255,255,.12)",
-                  color: cartCount > 0 ? colors.ink : "#fff", fontWeight: 600, fontSize: 14, flexShrink: 0,
-                  transition: "background .3s ease, color .3s ease",
+                key={cat}
+                role="tab"
+                aria-selected={activeCategory === cat}
+                className={`aj-chip2${activeCategory === cat ? " on" : ""}`}
+                onClick={() => {
+                  setActiveCategory(cat);
+                  document.getElementById("menu")?.scrollIntoView({ behavior: "smooth", block: "start" });
                 }}
               >
-                <ShoppingBag size={18} />
-                {cartCount > 0 && (
-                  <span key={cartCount} className="aj-pop">
-                    {cartCount}<span className="aj-dock-total"> · ${cartSubtotal.toFixed(2)}</span>
-                  </span>
-                )}
+                {cat}
               </button>
-            </div>
-
-            <div className="aj-chips" role="tablist" aria-label="Menu categories">
-              {CATEGORY_LIST.map((cat) => (
-                <button
-                  key={cat}
-                  role="tab"
-                  aria-selected={activeCategory === cat}
-                  className={`aj-chip2${activeCategory === cat ? " on" : ""}`}
-                  onClick={() => {
-                    setActiveCategory(cat);
-                    document.getElementById("menu")?.scrollIntoView({ behavior: "smooth", block: "start" });
-                  }}
-                >
-                  {cat}
-                </button>
-              ))}
-            </div>
+            ))}
           </div>
+
+          <label className="aj-slim-search">
+            <Search size={15} style={{ flexShrink: 0, opacity: 0.75 }} />
+            <input
+              ref={searchRef}
+              className="aj-dock-input"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search"
+              aria-label="Search the menu"
+            />
+            {query && (
+              <button onClick={() => setQuery("")} aria-label="Clear search" className="aj-slim-clear">
+                <X size={11} />
+              </button>
+            )}
+          </label>
+
+          <button
+            className="aj-btn aj-slim-cart"
+            data-full={cartCount > 0 ? "1" : "0"}
+            onClick={cartCount > 0 ? onOpenCart : onOpenMyOrders}
+            aria-label={cartCount > 0 ? "Open cart" : "View my orders"}
+          >
+            <ShoppingBag size={16} />
+            {cartCount > 0 && (
+              <span key={cartCount} className="aj-pop">
+                {cartCount}<span className="aj-dock-total"> · ${cartSubtotal.toFixed(2)}</span>
+              </span>
+            )}
+          </button>
         </div>
 
         {sidebarOpen && (

@@ -249,7 +249,7 @@ export default function AIWaiterPanel({ onClose, onAddToCart, onGoToCart, tableL
         display: "flex",
         alignItems: "flex-end",
         justifyContent: "center",
-        zIndex: 10,
+        zIndex: 60,
       }}
       onClick={onClose}
     >
@@ -259,7 +259,10 @@ export default function AIWaiterPanel({ onClose, onAddToCart, onGoToCart, tableL
         style={{
           width: "100%",
           maxWidth: 480,
-          height: "min(78vh, 640px)",
+          height: "min(92dvh, 720px)",
+          maxHeight: "100dvh",
+          paddingBottom: "env(safe-area-inset-bottom, 0px)",
+          boxSizing: "border-box",
           background: colors.bg,
           borderRadius: "20px 20px 0 0",
           fontFamily: fonts.body,

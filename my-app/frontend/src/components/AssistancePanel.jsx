@@ -50,10 +50,13 @@ export default function AssistancePanel({ onClose, tableLabel, setTableLabel }) 
         onClick={(e) => e.stopPropagation()}
         style={{
           width: "100%",
+          boxSizing: "border-box",
           maxWidth: 480,
+          maxHeight: "100dvh",
+          overflowY: "auto",
           background: colors.bg,
           borderRadius: "20px 20px 0 0",
-          padding: "22px 20px 32px",
+          padding: "22px 20px calc(32px + env(safe-area-inset-bottom))",
           fontFamily: fonts.body,
         }}
       >
@@ -174,7 +177,7 @@ export default function AssistancePanel({ onClose, tableLabel, setTableLabel }) 
                 {error}
               </p>
             )}
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 12 }}>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: 10 }}>
             {OPTIONS.map(({ key, type, label, icon: Icon, bg, fg, ring }, index) => (
               <button
                 key={key}
@@ -189,7 +192,7 @@ export default function AssistancePanel({ onClose, tableLabel, setTableLabel }) 
                   background: colors.card,
                   border: `0.5px solid ${colors.line}`,
                   borderRadius: 14,
-                  padding: "18px 8px",
+                  padding: "18px 6px", minWidth: 0, boxSizing: "border-box",
                   cursor: "pointer",
                   animation: "aj-fade-up 0.35s cubic-bezier(0.16,1,0.3,1) both",
                   animationDelay: `${index * 40}ms`,
@@ -210,7 +213,7 @@ export default function AssistancePanel({ onClose, tableLabel, setTableLabel }) 
                 >
                   <Icon size={19} />
                 </span>
-                <span style={{ fontSize: 13, color: colors.ink, fontWeight: 500 }}>{label}</span>
+                <span style={{ fontSize: 12.5, color: colors.ink, fontWeight: 500, textAlign: "center", lineHeight: 1.25 }}>{label}</span>
               </button>
             ))}
             </div>

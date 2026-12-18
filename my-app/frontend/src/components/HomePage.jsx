@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { colors, fonts } from "../theme";
 import Logo from "./Logo";
@@ -8,7 +8,7 @@ import useReveal from "../useReveal";
 // Hero film: put it at public/media/hero.mp4 (+ hero-poster.png). Until it
 // exists, a slow-moving dish photo is shown instead.
 const HERO_VIDEO = "/media/hero.mp4";
-const HERO_POSTER = "/media/hero-poster.png";
+const HERO_POSTER = "/media/hero-poster.jpg";
 const FALLBACK_ID = "mashawi__mixed-grills-with-lamb-chops";
 
 const MARQUEE = ["Hummus", "Mixed Grill", "Makanek", "Fattoush", "Lamb Chops", "Shish Tawouk", "Kebbeh", "Fresh Seafood"];
@@ -62,8 +62,21 @@ export default function HomePage() {
   const copyRef = useRef(null);
   const barRef = useRef(null);
   const videoRef = useRef(null);
+  const [failed, setFailed] = useState(false);
   const fallback = MENU_ITEMS.find((d) => d.id === FALLBACK_ID)?.photo;
   useReveal([]);
+
+  // Start the film immediately; if the browser held it back, start on the first touch or click.
+  useEffect(() => {
+    const v = videoRef.current;
+    if (!v) return undefined;
+    v.muted = true;
+    const go = () => v.play().catch(() => {});
+    go();
+    window.addEventListener("pointerdown", go, { once: true });
+    window.addEventListener("scroll", go, { once: true, passive: true });
+    return () => { window.removeEventListener("pointerdown", go); window.removeEventListener("scroll", go); };
+  }, []);
 
   // Parallax on the film, fade-out of the headline, and a thin progress line.
   useEffect(() => {
@@ -101,6 +114,7 @@ export default function HomePage() {
         .aj-arch { transition: transform .6s cubic-bezier(.16,1,.3,1); }
         .aj-arch:hover { transform: translateY(-8px); }
         @keyframes aj-rise { from { opacity: 0; transform: translateY(34px); } to { opacity: 1; transform: none; } }
+        video::-webkit-media-controls, video::-webkit-media-controls-panel, video::-webkit-media-controls-start-playback-button, video::-webkit-media-controls-overlay-play-button { display: none !important; -webkit-appearance: none; opacity: 0; }
         .aj-hero-fallback { animation: aj-kenburns 20s ease-in-out infinite alternate; }
         .aj-cue { animation: aj-cue 2s ease-in-out infinite; }
         .aj-rise { animation: aj-rise 1.1s cubic-bezier(.16,1,.3,1) both; }
@@ -121,17 +135,23 @@ export default function HomePage() {
             ref={videoRef}
             autoPlay
             muted
+            defaultMuted
             loop
             playsInline
+            controls={false}
+            disablePictureInPicture
+            disableRemotePlayback
             preload="auto"
+            onLoadedData={(e) => e.currentTarget.play().catch(() => {})}
             poster={HERO_POSTER}
-            onError={(e) => { e.currentTarget.style.display = "none"; }}
+            onError={() => setFailed(true)}
             style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
           >
-            <source src={HERO_VIDEO} type="video/mp4" />
+            <source src={HERO_VIDEO} type="video/mp4" onError={() => setFailed(true)} />
           </video>
-          {fallback && (
-            <img className="aj-hero-fallback" src={fallback} alt="" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", zIndex: -1 }} />
+          <img src={HERO_POSTER} alt="" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", zIndex: -1 }} />
+          {fallback && failed && (
+            <img className="aj-hero-fallback" src={fallback} alt="" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", zIndex: 1 }} />
           )}
         </div>
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(3,50,70,.55) 0%, rgba(3,50,70,.18) 38%, rgba(3,50,70,.88) 100%)" }} />
